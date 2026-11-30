@@ -1,20 +1,12 @@
-## Leira PixelFX beta 1.7.23 + program 1.4.0
+## Leira PixelFX beta 1.7.24 (testowa)
 
-**Nowy program 1.4.0** dla Maca, Windowsa i Linuksa. Kto ma program 1.3.0, dostanie go przez **⟳ aktualizacje** (Mac i Linux podmieniają się same, Windows uruchamia nowy instalator).
+Mała aktualizacja (bez reinstalacji). Najpierw trafia do administratora; dla wszystkich po kliknięciu „Opublikuj dla wszystkich”.
 
-- Nowy program 1.4.0 (Mac, Windows, Linux): administrator może zainstalować wersję testową u siebie w programie, zanim opublikuje ją dla wszystkich.
-- Panel administratora pokazuje, kiedy działa wersja testowa, i ma przycisk „Wróć do wersji publicznej”.
-- Zawiera zmianę hasła administratora z wersji testowej 1.7.22.
-- Dla pozostałych użytkowników aktualizacje działają jak dotąd.
+- Nowe foldery w sekcji Leira według tego, co efekt robi: ataki wręcz, ataki dystansowe, ataki magiczne, pułapki, leczenie i wzmocnienia, tarcze, statusy, otoczenie i inne.
+- Na górze sekcji Leira: „★ wszystkie efekty Leira” pokazuje wszystkie 147 efektów naraz.
+- W widokach Leira nad siatką są przyciski żywiołów (ogień, lód, woda…) do zawężania listy.
+- Sekcje pixelfx.io i CC0 bez zmian. Ręcznie przeniesione kafelki Leira wracają raz do nowych kategorii; własne foldery i ukryte efekty zostają.
 - Liczebność biblioteki bez zmian: **147** efektów Leira, **244** pixelfx.io, **90** CC0, razem **481**. Nie dodano nowych animacji efektów.
+- `effects.json`: efekty Leira mają nową `category`, poprzednią w `legacyCategory` oraz `element`; pixelfx.io i CC0 bez zmian.
 
-### Instalatory
-
-| System | Plik | Rozmiar |
-|---|---|---|
-| Mac (Apple Silicon) | `Leira-PixelFX-1.4.0-arm64.dmg` | 102 MB |
-| Mac (zip) | `Leira-PixelFX-1.4.0-mac.zip` | 106 MB |
-| Windows | `Leira-PixelFX-Setup-1.4.0.exe` | 96 MB |
-| Linux | `Leira-PixelFX-1.4.0-x86_64.AppImage` | 113 MB |
-
-Program nie jest podpisany certyfikatem Apple ani Microsoft. Na Macu przy pierwszym uruchomieniu kliknij aplikację prawym przyciskiem → **Otwórz** (albo Ustawienia systemowe → Prywatność i ochrona → **Otwórz mimo to**). Na Windowsie w oknie SmartScreen wybierz **Więcej informacji → Uruchom mimo to**.
+Instalatory programu 1.4.0 (Mac, Windows, Linux) są w wydaniu [beta 1.7.23](https://github.com/Leira-Studio/leira-pixelfx/releases/tag/beta-1.7.23).
