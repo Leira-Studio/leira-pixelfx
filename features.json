@@ -1,7 +1,12 @@
 {
   "version": 1,
-  "note": "Leira PixelFX feature flags. public = everyone, admin = only the logged-in administrator. Edited from the admin panel in the app.",
+  "note": "Leira PixelFX feature flags. public = everyone, admin = only the logged-in administrator. hiddenLinks = links in 'Leira Studio w sieci' hidden for everyone. Edited from the admin panel in the app.",
   "flags": {
     "scenes": "admin"
-  }
+  },
+  "hiddenLinks": [
+    "indiegogo",
+    "patreon",
+    "telegram"
+  ]
 }
