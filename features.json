@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "note": "Leira PixelFX feature flags. public = everyone, admin = only the logged-in administrator. Edited from the admin panel in the app.",
+  "flags": {
+    "scenes": "admin"
+  }
+}
