@@ -20,11 +20,11 @@
     "notes": "• Nowy program 1.4.0: administrator może zainstalować wersję testową u siebie w programie, zanim opublikuje ją dla wszystkich, i wrócić do wersji publicznej.\n• Dla pozostałych użytkowników aktualizacje działają tak jak dotąd.\n• Zawiera beta 1.7.23."
   },
   "web": {
-    "version": "1.7.27",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.27/leira-web-1.7.27.html",
-    "sha256": "16b42c79197cced55e555eb15423067634f64d5243383b546df17755e14eab4d",
-    "size": 4219928,
+    "version": "1.7.28",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.28/leira-web-1.7.28.html",
+    "sha256": "8cc23458d50e6f385a2336c85ee84677819da62cdcce84f5fdb698824308ca21",
+    "size": 4221486,
     "minShell": "1.3.0",
-    "notes": "• Mage energy ball ma nową opcję „poziom ładowania” (1–3). Poziom 1 to dotychczasowa animacja. Na poziomie 2 ładowanie trwa dłużej, a kula jest 2× większa; na poziomie 3 ładowanie trwa najdłużej, a kula jest 3× większa. Rzut, ślad na ziemi i wybuch rosną razem z poziomem.\n• Postać dłużej trzyma ręce w górze, a trafienie w manekina zgrywa się z animacją. Poziom działa też w eksporcie ZIP/PNG i razem z „kolor efektu”.\n• Zawiera też zmiany z 1.7.25 i 1.7.26: zmiana koloru efektów Leira oraz angielski, gdy język systemu nie jest obsługiwany.\n• Biblioteka bez zmian: Leira 147, razem 481. Nie dodano nowych efektów."
+    "notes": "• Mage energy ball, poziomy 2 i 3: zamiast kilku wybuchów jest jeden – ta sama animacja wybuchu co dotąd, tylko trochę większa (poziom 2 ok. 1,25×, poziom 3 ok. 1,5×). Błysk, fala i światło rosną tak samo.\n• Poziom 1 bez zmian. Kula, ładowanie i czasy z 1.7.27 bez zmian; zmiana koloru i eksport ZIP działają jak dotąd.\n• Zawiera też „poziom ładowania” (1–3) dla Mage energy ball z 1.7.27.\n• Biblioteka bez zmian: Leira 147, razem 481. Nie dodano nowych efektów."
   }
 }
