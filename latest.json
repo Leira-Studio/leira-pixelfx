@@ -20,11 +20,11 @@
     "notes": "• Nowy program 1.4.0: administrator może zainstalować wersję testową u siebie w programie, zanim opublikuje ją dla wszystkich, i wrócić do wersji publicznej.\n• Dla pozostałych użytkowników aktualizacje działają tak jak dotąd.\n• Zawiera beta 1.7.23."
   },
   "web": {
-    "version": "1.7.24",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.24/leira-web-1.7.24.html",
-    "sha256": "f8e3eef36b2e8862f9a1e8263d50c14973bd3103a821abcbef5aef9105239eed",
-    "size": 4207280,
+    "version": "1.7.25",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.25/leira-web-1.7.25.html",
+    "sha256": "8b83a26141d5c1c185a4e72140f437e1f15019ee6ac859d1650412fd2ca5f3de",
+    "size": 4207489,
     "minShell": "1.3.0",
-    "notes": "• Nowe foldery w sekcji Leira według tego, co efekt robi: ataki wręcz, ataki dystansowe, ataki magiczne, pułapki, leczenie i wzmocnienia, tarcze, statusy, otoczenie i inne.\n• Na górze sekcji Leira: „★ wszystkie efekty Leira” pokazuje wszystkie 147 efektów naraz.\n• W widokach Leira nad siatką są przyciski żywiołów (ogień, lód, woda…) do zawężania listy.\n• Sekcje pixelfx.io i CC0 bez zmian. Ręcznie przeniesione kafelki Leira wracają raz do nowych kategorii; własne foldery i ukryte efekty zostają.\n• Biblioteka bez zmian: Leira 147, razem 481. Nie dodano nowych animacji."
+    "notes": "• Jeśli język systemu nie jest obsługiwany, program startuje po angielsku (wcześniej po polsku). Obsługiwany język systemu i zapisany wybór działają jak dotąd.\n• Biblioteka bez zmian: Leira 147, razem 481. Nie dodano nowych animacji."
   }
 }
