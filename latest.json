@@ -17,11 +17,11 @@
     }
   },
   "web": {
-    "version": "1.7.19",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.19/leira-web-1.7.19.html",
-    "sha256": "c8aecdebbfad0b3106a6ca6983beb601cccc4e4b71ac72cbad03595a6d4a6188",
-    "size": 4138171,
+    "version": "1.7.20",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.20/leira-web-1.7.20.html",
+    "sha256": "94cdca40586389c0017d5edbb96e14d5cb27b369321351e97bc755cfab298557",
+    "size": 4143202,
     "minShell": "1.3.0",
-    "notes": "• Sword whirlwind: nowy parametr „żywioł” — domyślny, ognisty, wodny, mroczny, lodowy, elektryczny, toksyczny i święty. Przemalowuje pierścienie ostrza, poświatę, iskry i błysk trafienia; animacja zostaje ta sama.\n• Żywioł działa w podglądzie, w eksporcie ZIP/PNG, w zapisanych wariantach („zapisz w Moje”) i w edytorze sceny (lista „żywioł” w ustawieniach zaznaczonego efektu).\n• Biblioteka bez zmian liczebności: Leira 147, razem 481. Nie dodano nowych animacji."
+    "notes": "• Plakietka NEW: efekty, które doszły w ostatniej aktualizacji z nowymi efektami, mają w bibliotece różową plakietkę „NEW” na kafelku i przy nazwie w podglądzie.\n• Plakietka nie znika po obejrzeniu efektu. Zostaje do następnej aktualizacji, w której dojdą nowe efekty, i wtedy przechodzi na nie.\n• Biblioteka bez zmian liczebności: Leira 147, razem 481. Nie dodano nowych animacji."
   }
 }
