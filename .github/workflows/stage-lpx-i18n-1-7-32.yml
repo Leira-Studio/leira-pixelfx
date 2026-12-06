@@ -1,0 +1,35 @@
+name: Stage PixelFX localization beta 1.7.32
+on:
+  push:
+    branches: [test/1.7.32-i18n]
+    paths: [.github/workflows/stage-lpx-i18n-1-7-32.yml]
+permissions:
+  contents: write
+concurrency: pixelfx-stage-beta-1-7-32
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build and verify the versioned content bundle
+        run: |
+          set -euo pipefail
+          cp latest.json translated.json
+          base=https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.31
+          curl -fsSL --retry 2 "$base/leira-web-1.7.31.html" -o base.html
+          curl -fsSL --retry 2 "$base/effects.json" -o effects.json
+          python3 build-i18n-beta.py
+          echo '412fd94d0a18bdab99c619fa6306a7dc66e5be9fbfed188dd3523b5888aeddb4  leira-web-1.7.32.html' | sha256sum --check
+          for script in check-*.js; do node --check "$script"; done
+      - name: Create only the administrator-test prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          current=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)
+          test "$current" = beta-1.7.31
+          gh release create beta-1.7.32 leira-web-1.7.32.html latest.json effects.json CREDITS-OpenGameArt.txt LICENSE-pixelfx.txt LICENSE-PixelifySans-OFL.txt NOTICE --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Leira PixelFX beta 1.7.32" --notes-file notes.md --prerelease --latest=false
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = "$current"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/beta-1.7.32" --jq .prerelease)" = true
