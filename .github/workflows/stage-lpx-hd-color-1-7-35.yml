@@ -1,0 +1,36 @@
+name: Stage PixelFX flame palette and HD controls beta 1.7.35
+on:
+  push:
+    branches: [test/1.7.35-hd-flame-palette]
+    paths: [.github/workflows/stage-lpx-hd-color-1-7-35.yml]
+permissions:
+  contents: write
+concurrency: pixelfx-stage-beta-1-7-35
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build and verify the content update
+        working-directory: hd-color
+        run: |
+          set -euo pipefail
+          base=https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.34
+          for file in leira-web-1.7.34.html latest.json effects.json; do curl -fsSL --retry 2 "$base/$file" -o "$file"; done
+          python3 build.py
+          echo 'c7491543cbb5dfaa28fdaa52cb62c244300ba3965cd3d3ca3338c147d4f3bb75  leira-web-1.7.35.html' | sha256sum --check
+          for script in check-*.js; do node --check "$script"; done
+          mv new-latest.json latest.json
+          mv new-effects.json effects.json
+      - name: Stage administrator-test prerelease without promoting it
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          current=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)
+          case "$current" in beta-1.7.31|beta-1.7.32|beta-1.7.33|beta-1.7.34) ;; *) echo "Unexpected public release: $current"; exit 1 ;; esac
+          gh release create beta-1.7.35 hd-color/leira-web-1.7.35.html hd-color/latest.json hd-color/effects.json CREDITS-OpenGameArt.txt LICENSE-pixelfx.txt LICENSE-PixelifySans-OFL.txt NOTICE --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Leira PixelFX beta 1.7.35 – HD controls and flame color" --notes-file hd-color/notes.md --prerelease --latest=false
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = "$current"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/beta-1.7.35" --jq .prerelease)" = true
