@@ -1,0 +1,63 @@
+name: Stage PixelFX 70-effect beta 1.7.37
+on:
+  push:
+    branches: [test/1.7.37-effects-70]
+    paths: [.github/workflows/stage-lpx-pack70-1-7-37.yml]
+permissions:
+  contents: write
+concurrency: pixelfx-stage-beta-1-7-37
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Reproduce verified build
+        working-directory: pack70
+        run: |
+          set -euo pipefail
+          mkdir -p base source es
+          for p in source-part-*.b64; do
+            while IFS= read -r line; do printf '%s' "$line" | base64 -d; done < "$p"
+          done > source.tar.gz
+          echo 'addfc5e914567ebaff7ea37516da38af6fe82789c29980c5c45c517d58c195de  source.tar.gz' | sha256sum --check
+          tar -xzf source.tar.gz -C source
+          curl -fsSL --retry 2 https://registry.npmjs.org/@esbuild/linux-x64/-/linux-x64-0.25.10.tgz | tar xz -C es
+          echo 'b26b7502819ba76774dfd0b61f8c7d1ab8ee99482fca7b5970df746ce6042974  es/package/bin/esbuild' | sha256sum --check
+          url=https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.36
+          for f in leira-web-1.7.36.html latest.json effects.json CREDITS-OpenGameArt.txt LICENSE-pixelfx.txt LICENSE-PixelifySans-OFL.txt NOTICE; do
+            curl -fsSL --retry 2 "$url/$f" -o "base/$f"
+          done
+          sha256sum --check <<'HASH'
+          bfec27e86dbac3e0b8f4aa552c8417b8f609961e8b75f49e6f13d86ae50d073f  base/leira-web-1.7.36.html
+          21793b73b98db9375cce020610e10a07c526e0c0bace8f1c4792e79d1ad2fe31  base/effects.json
+          d00cad11f596aa999aac2a305055cab6f79668de090da046dd7163006d3d4dd7  base/latest.json
+          HASH
+          python3 build.py
+          sha256sum --check <<'HASH'
+          bfe91f509a16649b3201e85aa939af5810e6e77e0caa6f9e48b58362c3d4274d  out/leira-web-1.7.37.html
+          341676c135e1f9d3c720f92ee0b5b90690ed61baa369427949c8801ecad02c51  out/effects.json
+          fa4ef0e22bdd208cdeacdac58b1155020cc86e6bc61dcc18257b372500a458d8  out/latest.json
+          HASH
+          python3 - <<'PY'
+          from pathlib import Path
+          import re, subprocess
+          s=Path("out/leira-web-1.7.37.html").read_text()
+          for index,(attrs,src) in enumerate(re.findall(r'<script\b([^>]*)>(.*?)</script\s*>',s,re.S|re.I)):
+              if src.strip() and 'src=' not in attrs and 'application/json' not in attrs and 'importmap' not in attrs:
+                  p=Path(f"check-{index}.mjs")
+                  p.write_text(src)
+                  subprocess.run(["node","--check",str(p)],check=True)
+          PY
+      - name: Stage the test update without changing the public version
+        working-directory: pack70/out
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          current=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)
+          test "$current" = beta-1.7.31
+          gh release create beta-1.7.37 leira-web-1.7.37.html latest.json effects.json CREDITS-OpenGameArt.txt LICENSE-pixelfx.txt LICENSE-PixelifySans-OFL.txt NOTICE NOTICE-efekty-70.txt --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Leira PixelFX beta 1.7.37 — 70 nowych efektów" --notes-file notes.md --prerelease --latest=false
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = "$current"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/beta-1.7.37" --jq '.prerelease and (.draft|not)')" = true
