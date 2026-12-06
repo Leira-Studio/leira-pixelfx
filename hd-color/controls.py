@@ -19,7 +19,7 @@ def controls(s,rep):
  b=s.index('function LpxHDExtra(',a)
  s=s[:a]+s[b:]
  s=rep(s,'const a=At("input",{type:"checkbox",checked:p.opts.hd?.show?.[k]??d.show[k]});a.dataset.hdLayer=k;a.onchange=()=>{(defaults().show||={})[k]=a.checked;dirty()};return Se(LpxHDW(j),a)','const a=At("input",{type:"checkbox",checked:p.opts.hd?.show?.[k]??d.show[k]});a.dataset.hdLayer=k;a.onchange=()=>{(defaults().show||={})[k]=a.checked;dirty()};return Se(j<0?LpxHDM(-j):LpxHDW(j),a)')
- s=rep(s,'haze:7,obstacle:8,floorLight:9,wet:10','haze:7,obstacle:8,floorLight:9,wet:10,refl:-6')
+ s=rep(s,'haze:7,obstacle:8,floorLight:9,wet:10','haze:7,obstacle:8,wet:10,refl:-6')
  a=s.index(' function preset(only){');b=s.index(' const sub=At(',a)
  s=s[:a]+''' function preset(which){
   defaults().show=which==="only"?{...d.show,prop:false,fire:false,light:true,glow:true,smoke:false,sparks:false,haze:false,obstacle:false}:which==="noprop"?{...d.show,prop:false}:which==="nolight"?{...d.show,light:false}:{...d.show};
@@ -42,7 +42,7 @@ def controls(s,rep):
  s=rep(s,'return Se(LpxHDW(j),...inputs)','return Se(j<0?LpxHDM(-j):LpxHDW(j),...inputs)')
  s=rep(s,'sec.append(buttons,sub,Se(LpxHDW(13),dragMode),','''const resolution=select([["2","HD 320×240"],["1",LpxHDM(1)+" 160×120"]],String(p.opts.hd?.res===1?1:2),v=>{p.resizeResolution(+v);p.onHDResolution?.()});
  const style=select([["pixel",LpxHDM(3)],["retro",LpxHDM(4)],["gladki",LpxHDM(5)]],val("style"),v=>opt("style",v));
- sec.append(buttons,sub,Se(LpxHDM(0),resolution),Se(LpxHDM(2),style),Se(LpxHDW(13),dragMode),''')
+ sec.append(buttons,setCheck("floorLight",9),sub,Se(LpxHDM(0),resolution),Se(LpxHDM(2),style),Se(LpxHDW(13),dragMode),''')
  s=rep(s,'Se(LpxHDW(21),lightColor,resetColor)','Se(LpxHDW(21),lightPreset,lightColor,resetColor)')
  s=rep(s,' sec.append(fine);',''' const resetLight=At("button",{type:"button",className:"btn",textContent:LpxHDM(9)});
  resetLight.onclick=()=>{for(const k of ["lx","ly","lz"]){opt(k,0);xy[k].forEach(i=>i.value=0)}};
