@@ -1,0 +1,85 @@
+name: Stage PixelFX pre-HD restore 1.7.36
+on:
+  push:
+    branches: [test/1.7.36-restore-pre-hd]
+    paths: [.github/workflows/stage-lpx-restore-1-7-36.yml]
+permissions:
+  contents: write
+concurrency: pixelfx-stage-beta-1-7-36
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Restore beta 1.7.32 under a newer in-app update number
+        run: |
+          set -euo pipefail
+          base=https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.32
+          for f in leira-web-1.7.32.html latest.json effects.json CREDITS-OpenGameArt.txt LICENSE-pixelfx.txt LICENSE-PixelifySans-OFL.txt NOTICE; do
+            curl -fsSL --retry 2 "$base/$f" -o "$f"
+          done
+          sha256sum --check <<'HASHES'
+          412fd94d0a18bdab99c619fa6306a7dc66e5be9fbfed188dd3523b5888aeddb4  leira-web-1.7.32.html
+          9191f81664dce0fb18572bfcdb337226e6310ba2281fad2735f0a8f27ff1e3ba  latest.json
+          21793b73b98db9375cce020610e10a07c526e0c0bace8f1c4792e79d1ad2fe31  effects.json
+          HASHES
+          python3 - <<'PY'
+          import hashlib, json, re
+          from pathlib import Path
+          v = "1.7.36"
+          notes = {
+              "pl": "Przywrócono bibliotekę sprzed testowej paczki HD. Zachowano tłumaczenia opisów aktualizacji.",
+              "en": "Restored the library from before the HD test pack. Update notes remain translated.",
+              "de": "Die Bibliothek von vor dem HD-Testpaket wurde wiederhergestellt. Die Versionshinweise bleiben übersetzt.",
+              "fr": "La bibliothèque antérieure au pack de test HD a été restaurée. Les notes de mise à jour restent traduites.",
+              "es": "Se restauró la biblioteca anterior al paquete HD de prueba. Se mantienen las traducciones de las notas de actualización.",
+              "ru": "Восстановлена библиотека до установки тестового HD-пакета. Переводы описаний обновлений сохранены.",
+              "zh": "已恢复 HD 测试包之前的素材库，并保留更新说明的翻译。",
+              "ja": "HD テストパック追加前のライブラリに戻しました。更新情報の翻訳はそのままです。"
+          }
+          def j(value):
+              return json.dumps(value, ensure_ascii=False, separators=(",",":"))
+          old = Path("leira-web-1.7.32.html").read_bytes()
+          s = old.decode("utf-8")
+          ch = [
+              ('var oit="1.7.32",LzHistoryI18n={', 'var oit="'+v+'",LzHistoryI18n={'+j(v)+':'+j({k:[t] for k,t in notes.items()})+','),
+              ('$k=[{v:oit,date:"2026-12-06",items:[', '$k=[{v:oit,date:"2026-12-06",items:['+j(notes["pl"])+']},{v:"1.7.32",date:"2026-12-06",items:['),
+          ]
+          m = re.search(r'(window\.leiraChannel==="test"&&n\.current===oit\?DDt\()\{[^}]+\}',s)
+          assert m
+          ch.append((m[0],m[1]+j(notes)))
+          for before, after in ch:
+              assert s.count(before)==1
+              s = s.replace(before,after,1)
+          recovered = s
+          for before, after in reversed(ch):
+              assert recovered.count(after)==1
+              recovered = recovered.replace(after,before,1)
+          assert recovered.encode("utf-8")==old
+          count=0
+          for attrs, js in re.findall(r'<script\b([^>]*)>(.*?)</script\s*>',s,re.S|re.I):
+              if js.strip() and 'src=' not in attrs and 'application/json' not in attrs and 'importmap' not in attrs:
+                  count+=1
+                  Path(f'verify-{count}.mjs').write_text(js)
+          assert count
+          file = Path(f'leira-web-{v}.html')
+          out=s.encode("utf-8")
+          file.write_bytes(out)
+          manifest=Path('latest.json')
+          d=json.loads(manifest.read_text())
+          assert d['web']['version']=='1.7.32'
+          assert set(d['web']['notes'])==set(notes)
+          d['web'].update(version=v,url=f'https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-{v}/{file.name}',size=len(out),sha256=hashlib.sha256(out).hexdigest(),notes={k:'• '+t for k,t in notes.items()})
+          manifest.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          Path('notes.md').write_text("Powrót do biblioteki sprzed testowej paczki HD (z wersji 1.7.32), z zachowaniem tłumaczeń opisów aktualizacji. Do instalacji przez administratora. Bez reinstalacji i bez zmiany kanału publicznego.\n")
+          PY
+          for f in verify-*.mjs; do node --check "$f"; done
+          echo "Rollback assets verified"
+      - name: Create only the administrator-test prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = beta-1.7.31
+          gh release create beta-1.7.36 leira-web-1.7.36.html latest.json effects.json CREDITS-OpenGameArt.txt LICENSE-pixelfx.txt LICENSE-PixelifySans-OFL.txt NOTICE --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Leira PixelFX beta 1.7.36 — powrót do biblioteki sprzed HD" --notes-file notes.md --prerelease --latest=false
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = beta-1.7.31
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/beta-1.7.36" --jq '.prerelease and (.draft|not)')" = true
