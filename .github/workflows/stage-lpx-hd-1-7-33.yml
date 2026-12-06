@@ -1,0 +1,37 @@
+name: Stage PixelFX Fire & Light HD beta 1.7.33
+on:
+  push:
+    branches: [test/1.7.33-fire-light-hd]
+    paths: [.github/workflows/stage-lpx-hd-1-7-33.yml]
+permissions:
+  contents: write
+concurrency: pixelfx-stage-beta-1-7-33
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build and verify the small content update
+        working-directory: hd
+        run: |
+          set -euo pipefail
+          cat gallery.1.b64 gallery.2.b64 | base64 -d | gzip -d > gallery.html
+          base=https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.32
+          curl -fsSL --retry 2 "$base/leira-web-1.7.32.html" -o base.html
+          curl -fsSL --retry 2 "$base/latest.json" -o base-manifest.json
+          curl -fsSL --retry 2 "$base/effects.json" -o base-effects.json
+          python3 build.py
+          echo '0225827ccd4a8090cc5899c2a4ea783ddaa6e1e0eefcc709377a0b1e4d3ae5cf  leira-web-1.7.33.html' | sha256sum --check
+          for script in check-*.js; do node --check "$script"; done
+      - name: Stage administrator-test prerelease without promoting it
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          current=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)
+          case "$current" in beta-1.7.31|beta-1.7.32) ;; *) echo "Unexpected public release: $current"; exit 1 ;; esac
+          gh release create beta-1.7.33 hd/leira-web-1.7.33.html hd/latest.json hd/effects.json CREDITS-OpenGameArt.txt LICENSE-pixelfx.txt LICENSE-PixelifySans-OFL.txt NOTICE --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Leira PixelFX beta 1.7.33 – Ogień i Światło HD" --notes-file hd/notes.md --prerelease --latest=false
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = "$current"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/beta-1.7.33" --jq .prerelease)" = true
