@@ -63,7 +63,7 @@ class LpxHDPlayer {
  layout(aspect,pad){
   this.aspect=aspect;this.pad=pad;const W=this.scratch.width,H=this.scratch.height;
   this.canvas.width=Math.ceil(Math.max(W,H*aspect));this.canvas.height=Math.ceil(this.canvas.width/aspect);
-  const factor=this.thumb?1:Math.min(3,Math.max(.35,2.6/pad));
+  const factor=this.thumb?1:Math.min(3,Math.max(.35,BK[2]/pad));
   this.box={w:W*factor,h:H*factor,x:(this.canvas.width-W*factor)/2,y:(this.canvas.height-H*factor)/2};
   this.dirty=true;
  }
@@ -122,7 +122,7 @@ function LpxHDExtra(p,canvas,item){
  const buttons=At("div",{className:"inline"},[At("button",{className:"btn",type:"button",textContent:LpxHDW(11)}),At("button",{className:"btn",type:"button",textContent:LpxHDW(12)})]);buttons.children[0].onclick=()=>preset(true);buttons.children[1].onclick=()=>preset(false);
  const sub=At("details",{className:"sec"},[At("summary",{textContent:rt("ustawienia")}),...layers]);
  function select(opts,value,change){const a=At("select",{className:"btn"},opts.map(([k,label])=>At("option",{value:k,textContent:label,selected:k===value})));a.onchange=()=>change(a.value);return a;}
- const dragMode=select([["obj",LpxHDW(14)],["light",LpxHDW(3)],["obstacle",LpxHDW(15)]],"obj",v=>{if(v==="obstacle"){(defaults().show||={}).obstacle=true;sec.querySelector("[data-hd-layer=obstacle]").checked=true;dirty()}});
+ const dragMode=select([["obj",LpxHDW(14)],["hd-light",LpxHDW(3)],["obstacle",LpxHDW(15)]],"obj",v=>{if(v==="obstacle"){(defaults().show||={}).obstacle=true;sec.querySelector("[data-hd-layer=obstacle]").checked=true;dirty()}});
  const lightColor=At("input",{type:"color",className:"sw",value:val("lightColor")||"#ffc47a"});lightColor.oninput=()=>opt("lightColor",lightColor.value);
  const resetColor=At("button",{className:"btn",type:"button",textContent:"↺",title:rt("oryginalne kolory")});resetColor.onclick=()=>{delete defaults().lightColor;lightColor.value="#ffc47a";dirty()};
  const modeLabels=LpxHDModeNames[E2]||LpxHDModeNames.en, modes=LpxHDModes.map((k,i)=>[k,modeLabels[i]]).slice(raw.kind==="elec"?5:0,raw.kind==="elec"?14:5);
@@ -150,10 +150,17 @@ function LpxHDExtra(p,canvas,item){
  canvas.addEventListener("pointerdown",e=>{if(e.button!==0||e.ctrlKey||e.metaKey)return;const pos=point(e);if(pos[0]<0||pos[0]>raw.W||pos[1]<0||pos[1]>raw.H)return;drag={pos,id:e.pointerId};canvas.setPointerCapture(e.pointerId);canvas.style.cursor="grabbing"});
  canvas.addEventListener("pointermove",e=>{
   if(!drag||drag.id!==e.pointerId)return;const a=point(e),dx=a[0]-drag.pos[0],dy=a[1]-drag.pos[1],cl=LpxHDCore.clamp;drag.pos=a;
-  if(dragMode.value==="light"){opt("lx",cl((val("lx")||0)+dx,-160,160));opt("ly",cl((val("ly")||0)+dy,-120,120));for(const key of ["lx","ly"])xy[key].forEach(i=>i.value=Math.round(val(key)))}
+  if(dragMode.value==="hd-light"){opt("lx",cl((val("lx")||0)+dx,-160,160));opt("ly",cl((val("ly")||0)+dy,-120,120));for(const key of ["lx","ly"])xy[key].forEach(i=>i.value=Math.round(val(key)))}
   else if(dragMode.value==="obstacle"){const o={...d.obst,...p.opts.hd?.obst};o.x=cl(o.x+dx,0,raw.W);o.z=cl(o.z+dy/LpxHDCore.K,4,56);opt("obst",o)}
   else{opt("x",cl(val("x")+dx,0,raw.W));raw.ground?opt("z",cl(val("z")+dy/LpxHDCore.K,0,(raw.H-(val("floorH")??raw.floor??92))/LpxHDCore.K)):opt("y",cl(val("y")+dy,0,raw.H))}
  });
  ["pointerup","pointercancel","lostpointercapture"].forEach(k=>canvas.addEventListener(k,e=>{if(drag?.id===e.pointerId){drag=null;canvas.style.cursor="grab"}}));
  return sec;
+}
+function LpxHDEncode(c){
+ const uri=c.toDataURL("image/png");
+ if(!uri.startsWith("data:image/png;base64,"))throw Error("PNG canvas exceeds browser limits");
+ const b=atob(uri.slice(uri.indexOf(",")+1)),out=new Uint8Array(b.length);
+ for(let i=0;i<b.length;i++)out[i]=b.charCodeAt(i);
+ return out;
 }
