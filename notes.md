@@ -1,4 +1,4 @@
-## Leira PixelFX beta 1.7.51 (testowa)
+## Leira PixelFX beta 1.7.52 (testowa)
 
 Mała aktualizacja (bez reinstalacji). Najpierw trafia do administratora; dla wszystkich po kliknięciu „Opublikuj dla wszystkich”.
 
