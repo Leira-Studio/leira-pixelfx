@@ -29,20 +29,20 @@
     }
   },
   "web": {
-    "version": "1.7.56",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.56/leira-web-1.7.56.html",
-    "sha256": "a7ed50a41d961c527067dcb03b93b06f83f1e85fe900121d198dea5c6f39c6c5",
-    "size": 14719514,
+    "version": "1.7.57",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.57/leira-web-1.7.57.html",
+    "sha256": "8f466c3cdde3f14308e4e119acd8379302e860f9d5b34de77ef2db3d3ff04f77",
+    "size": 14730768,
     "minShell": "1.4.0",
     "notes": {
-      "pl": "• Hi-Bit Touring Sedan: model 3D z kolorem karoserii, otwieranymi drzwiami, maską i bagażnikiem, światłami, kierunkowskazami i wycieraczką.\n• Wolniejszy obrót z pauzą oraz ręczne oglądanie myszką, także od spodu. Dzień i noc oraz deszcz i śnieg. Pobranie modelu GLB z danymi w ZIP, bez PNG.",
-      "en": "• Hi-Bit Touring Sedan: 3D model with adjustable paint, opening doors, hood and trunk, lights, indicators and wiper.\n• Slower turntable with pause, drag to orbit (including underneath), day and night, rain and snow. GLB model and data in ZIP, no PNG.",
-      "de": "• Hi-Bit Touring Sedan: 3D-Modell mit Lackfarbe, Türen, Motorhaube, Kofferraum, Licht, Blinkern und Wischer.\n• Pausierbare Drehung, Tag und Nacht, Regen und Schnee. GLB und Modelldaten als ZIP, keine PNGs.",
-      "fr": "• Hi-Bit Touring Sedan : modèle 3D avec peinture réglable, portes, capot, coffre, feux et essuie-glace.\n• Rotation avec pause, jour et nuit, pluie et neige. Modèle GLB et données en ZIP, sans PNG.",
-      "es": "• Hi-Bit Touring Sedan: modelo 3D con pintura, puertas, capó, maletero, luces, intermitentes y limpiaparabrisas.\n• Giro con pausa, día y noche, lluvia y nieve. GLB y datos en ZIP, sin PNG.",
-      "ru": "• Hi-Bit Touring Sedan: 3D-модель с цветом кузова, подвижными дверями, капотом и багажником, фарами, поворотниками и дворником.\n• Пауза вращения, день и ночь, дождь и снег. GLB и данные в ZIP, без PNG.",
-      "zh": "• Hi-Bit Touring Sedan：3D 模型支持车身变色、车门、引擎盖、后备箱、车灯、转向灯和雨刷。\n• 慢速旋转可暂停，支持昼夜、雨雪。ZIP 包含 GLB 和数据，不含 PNG。",
-      "ja": "• Hi-Bit Touring Sedan：色変更、開閉可能なドア・ボンネット・トランク、ライト・方向指示器・ワイパー付き3Dモデル。\n• 回転の一時停止、昼夜、雨雪に対応。GLBとデータをZIPで取得、PNGなし。"
+      "pl": "• Hi-Bit Touring Sedan: śnieg osiada na szybie i karoserii. Krople łączą się i spływają po szybie, a na lakierze widać mokrą powierzchnię i odpryski.\n• Wycieraczka zostawia czysty ślad w miejscu, w którym przechodzi ostrze. Przy trwających opadach szyba ponownie się pokrywa. To efekt podglądu; ZIP GLB bez zmian.",
+      "en": "• Hi-Bit Touring Sedan: snow settles on the glass and bodywork. Rain runs down the glass and splashes off the wet bodywork.\n• The wiper clears its actual sweep path, which fills again during precipitation. Preview only; GLB export is unchanged.",
+      "de": "• Hi-Bit Touring Sedan: Schnee bleibt auf Scheibe und Karosserie liegen. Regen perlt, läuft ab und spritzt vom Lack. Der Wischer räumt seine Spur; nur in der Vorschau.",
+      "fr": "• Hi-Bit Touring Sedan: La neige s’accumule sur les vitres et la carrosserie. Les gouttes ruissellent et éclaboussent; l’essuie-glace dégage son passage. Aperçu uniquement.",
+      "es": "• Hi-Bit Touring Sedan: La nieve se acumula en el cristal y la carrocería. Las gotas resbalan y salpican. El limpiaparabrisas limpia su recorrido. Solo vista previa.",
+      "ru": "• Hi-Bit Touring Sedan: Снег оседает на стекле и кузове. Капли стекают и разбрызгиваются, дворник очищает свою траекторию. Только предпросмотр.",
+      "zh": "• Hi-Bit Touring Sedan: 积雪覆盖玻璃与车身；雨滴沿玻璃滑落，在车漆上溅开。雨刷清洁其扫过的区域。仅用于预览。",
+      "ja": "• Hi-Bit Touring Sedan: 雪が窓や車体に積もり、雨粒は窓を伝い車体で跳ねます。ワイパーが通った部分を拭き取ります。プレビューのみ。"
     }
   }
 }

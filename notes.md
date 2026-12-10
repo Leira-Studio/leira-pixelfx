@@ -1,9 +1,9 @@
 ## Hi-Bit Touring Sedan
 
-• Hi-Bit Touring Sedan: model 3D z kolorem karoserii, otwieranymi drzwiami, maską i bagażnikiem, światłami, kierunkowskazami i wycieraczką.
-• Wolniejszy obrót z pauzą oraz ręczne oglądanie myszką, także od spodu. Dzień i noc oraz deszcz i śnieg. Pobranie modelu GLB z danymi w ZIP, bez PNG.
+• Hi-Bit Touring Sedan: śnieg osiada na szybie i karoserii. Krople łączą się i spływają po szybie, a na lakierze widać mokrą powierzchnię i odpryski.
+• Wycieraczka zostawia czysty ślad w miejscu, w którym przechodzi ostrze. Przy trwających opadach szyba ponownie się pokrywa. To efekt podglądu; ZIP GLB bez zmian.
 
-• Hi-Bit Touring Sedan: 3D model with adjustable paint, opening doors, hood and trunk, lights, indicators and wiper.
-• Slower turntable with pause, drag to orbit (including underneath), day and night, rain and snow. GLB model and data in ZIP, no PNG.
+• Hi-Bit Touring Sedan: snow settles on the glass and bodywork. Rain runs down the glass and splashes off the wet bodywork.
+• The wiper clears its actual sweep path, which fills again during precipitation. Preview only; GLB export is unchanged.
 
 Draft for administrator testing.
