@@ -29,20 +29,20 @@
     }
   },
   "web": {
-    "version": "1.7.59",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.59/leira-web-1.7.59.html",
-    "sha256": "172347ee902c0667a07c827e3e9c29bb32ea5ab7d2f95a2be379f714a5bac557",
-    "size": 14732899,
+    "version": "1.7.60",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.60/leira-web-1.7.60.html",
+    "sha256": "207640e8cf70650e8f7a5f136695f19a7d8ab980975e90892b4370b2b7b854f4",
+    "size": 14739873,
     "minShell": "1.4.0",
     "notes": {
-      "pl": "• Hi-Bit Touring Sedan: Naprawiono pobieranie modelu: aplikacja otwiera folder zawierający GLB, dane i ustawienia. Kolejne pobrania nie nadpisują poprzednich.",
-      "en": "• Hi-Bit Touring Sedan: Fixed model download: the desktop app now opens the folder with the GLB and its data. Each download gets a separate folder.",
-      "de": "• Hi-Bit Touring Sedan: Der Modell-Download öffnet jetzt den Ordner mit GLB und Daten. Jeder Download erhält einen eigenen Ordner.",
-      "fr": "• Hi-Bit Touring Sedan: Le téléchargement ouvre désormais le dossier du GLB et de ses données. Chaque téléchargement crée son propre dossier.",
-      "es": "• Hi-Bit Touring Sedan: La descarga abre la carpeta con el GLB y sus datos. Cada descarga tiene su propia carpeta.",
-      "ru": "• Hi-Bit Touring Sedan: Загрузка открывает папку с GLB и данными. Для каждой загрузки создаётся отдельная папка.",
-      "zh": "• Hi-Bit Touring Sedan: 修正模型下载：打开包含 GLB 和数据的文件夹，每次下载使用单独的文件夹。",
-      "ja": "• Hi-Bit Touring Sedan: ダウンロード後にGLBとデータのフォルダが開きます。毎回別のフォルダに保存します。"
+      "pl": "• Hi-Bit Touring Sedan: ZIP auta zawiera teraz także 48 klatek PNG, arkusz z metadanymi i osiem osobnych kierunków. Przezroczyste tło, wybrany lakier, GLB nadal w paczce.",
+      "en": "• Hi-Bit Touring Sedan: The car ZIP now also includes 48 PNG frames, an atlas with metadata and eight direction sprites. Transparent backgrounds and selected paint; GLB is still included.",
+      "de": "• Hi-Bit Touring Sedan: Die Auto-ZIP-Datei enthält jetzt auch 48 PNG-Bilder, einen Atlas und acht Blickrichtungen. Transparenter Hintergrund; GLB bleibt enthalten.",
+      "fr": "• Hi-Bit Touring Sedan: Le ZIP de la voiture inclut désormais 48 PNG, un atlas et huit directions. Fond transparent et GLB conservé.",
+      "es": "• Hi-Bit Touring Sedan: El ZIP del coche incluye 48 PNG, un atlas y ocho direcciones. Fondo transparente y modelo GLB incluido.",
+      "ru": "• Hi-Bit Touring Sedan: В ZIP добавлены 48 кадров PNG, атлас и восемь направлений. Фон прозрачный, GLB остаётся в комплекте.",
+      "zh": "• Hi-Bit Touring Sedan: 汽车 ZIP 新增 48 张透明 PNG、图集和 8 个方向。保留 GLB。",
+      "ja": "• Hi-Bit Touring Sedan: 車のZIPに透明PNG 48枚、アトラス、8方向の画像を追加。GLBも引き続き同梱。"
     }
   }
 }
