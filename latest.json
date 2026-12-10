@@ -29,20 +29,20 @@
     }
   },
   "web": {
-    "version": "1.7.58",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.58/leira-web-1.7.58.html",
-    "sha256": "8793ffdc2f200686e859ea3bc9c80fbdc0987181dd0e29320a7a880e1bc0ce32",
-    "size": 14731567,
+    "version": "1.7.59",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.59/leira-web-1.7.59.html",
+    "sha256": "172347ee902c0667a07c827e3e9c29bb32ea5ab7d2f95a2be379f714a5bac557",
+    "size": 14732899,
     "minShell": "1.4.0",
     "notes": {
-      "pl": "• Hi-Bit Touring Sedan: Poprawiono lewą i prawą stronę drzwi i kierunkowskazów: z perspektywy kierowcy.",
-      "en": "• Hi-Bit Touring Sedan: Door and indicator sides now use the driver's forward-facing viewpoint.",
-      "de": "• Hi-Bit Touring Sedan: Türen und Blinker aus Fahrersicht korrekt beschriftet.",
-      "fr": "• Hi-Bit Touring Sedan: Les côtés des portes et clignotants suivent le point de vue du conducteur.",
-      "es": "• Hi-Bit Touring Sedan: Las puertas y los intermitentes se identifican desde el asiento del conductor.",
-      "ru": "• Hi-Bit Touring Sedan: Стороны дверей и указателей исправлены относительно водителя.",
-      "zh": "• Hi-Bit Touring Sedan: 修正车门和转向灯的左右标记，以驾驶员朝前为准。",
-      "ja": "• Hi-Bit Touring Sedan: ドアと方向指示器の左右を運転席から前を向いた基準に修正しました。"
+      "pl": "• Hi-Bit Touring Sedan: Naprawiono pobieranie modelu: aplikacja otwiera folder zawierający GLB, dane i ustawienia. Kolejne pobrania nie nadpisują poprzednich.",
+      "en": "• Hi-Bit Touring Sedan: Fixed model download: the desktop app now opens the folder with the GLB and its data. Each download gets a separate folder.",
+      "de": "• Hi-Bit Touring Sedan: Der Modell-Download öffnet jetzt den Ordner mit GLB und Daten. Jeder Download erhält einen eigenen Ordner.",
+      "fr": "• Hi-Bit Touring Sedan: Le téléchargement ouvre désormais le dossier du GLB et de ses données. Chaque téléchargement crée son propre dossier.",
+      "es": "• Hi-Bit Touring Sedan: La descarga abre la carpeta con el GLB y sus datos. Cada descarga tiene su propia carpeta.",
+      "ru": "• Hi-Bit Touring Sedan: Загрузка открывает папку с GLB и данными. Для каждой загрузки создаётся отдельная папка.",
+      "zh": "• Hi-Bit Touring Sedan: 修正模型下载：打开包含 GLB 和数据的文件夹，每次下载使用单独的文件夹。",
+      "ja": "• Hi-Bit Touring Sedan: ダウンロード後にGLBとデータのフォルダが開きます。毎回別のフォルダに保存します。"
     }
   }
 }
