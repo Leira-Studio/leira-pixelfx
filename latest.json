@@ -29,20 +29,20 @@
     }
   },
   "web": {
-    "version": "1.7.57",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.57/leira-web-1.7.57.html",
-    "sha256": "8f466c3cdde3f14308e4e119acd8379302e860f9d5b34de77ef2db3d3ff04f77",
-    "size": 14730768,
+    "version": "1.7.58",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.58/leira-web-1.7.58.html",
+    "sha256": "8793ffdc2f200686e859ea3bc9c80fbdc0987181dd0e29320a7a880e1bc0ce32",
+    "size": 14731567,
     "minShell": "1.4.0",
     "notes": {
-      "pl": "• Hi-Bit Touring Sedan: śnieg osiada na szybie i karoserii. Krople łączą się i spływają po szybie, a na lakierze widać mokrą powierzchnię i odpryski.\n• Wycieraczka zostawia czysty ślad w miejscu, w którym przechodzi ostrze. Przy trwających opadach szyba ponownie się pokrywa. To efekt podglądu; ZIP GLB bez zmian.",
-      "en": "• Hi-Bit Touring Sedan: snow settles on the glass and bodywork. Rain runs down the glass and splashes off the wet bodywork.\n• The wiper clears its actual sweep path, which fills again during precipitation. Preview only; GLB export is unchanged.",
-      "de": "• Hi-Bit Touring Sedan: Schnee bleibt auf Scheibe und Karosserie liegen. Regen perlt, läuft ab und spritzt vom Lack. Der Wischer räumt seine Spur; nur in der Vorschau.",
-      "fr": "• Hi-Bit Touring Sedan: La neige s’accumule sur les vitres et la carrosserie. Les gouttes ruissellent et éclaboussent; l’essuie-glace dégage son passage. Aperçu uniquement.",
-      "es": "• Hi-Bit Touring Sedan: La nieve se acumula en el cristal y la carrocería. Las gotas resbalan y salpican. El limpiaparabrisas limpia su recorrido. Solo vista previa.",
-      "ru": "• Hi-Bit Touring Sedan: Снег оседает на стекле и кузове. Капли стекают и разбрызгиваются, дворник очищает свою траекторию. Только предпросмотр.",
-      "zh": "• Hi-Bit Touring Sedan: 积雪覆盖玻璃与车身；雨滴沿玻璃滑落，在车漆上溅开。雨刷清洁其扫过的区域。仅用于预览。",
-      "ja": "• Hi-Bit Touring Sedan: 雪が窓や車体に積もり、雨粒は窓を伝い車体で跳ねます。ワイパーが通った部分を拭き取ります。プレビューのみ。"
+      "pl": "• Hi-Bit Touring Sedan: Poprawiono lewą i prawą stronę drzwi i kierunkowskazów: z perspektywy kierowcy.",
+      "en": "• Hi-Bit Touring Sedan: Door and indicator sides now use the driver's forward-facing viewpoint.",
+      "de": "• Hi-Bit Touring Sedan: Türen und Blinker aus Fahrersicht korrekt beschriftet.",
+      "fr": "• Hi-Bit Touring Sedan: Les côtés des portes et clignotants suivent le point de vue du conducteur.",
+      "es": "• Hi-Bit Touring Sedan: Las puertas y los intermitentes se identifican desde el asiento del conductor.",
+      "ru": "• Hi-Bit Touring Sedan: Стороны дверей и указателей исправлены относительно водителя.",
+      "zh": "• Hi-Bit Touring Sedan: 修正车门和转向灯的左右标记，以驾驶员朝前为准。",
+      "ja": "• Hi-Bit Touring Sedan: ドアと方向指示器の左右を運転席から前を向いた基準に修正しました。"
     }
   }
 }
