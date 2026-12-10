@@ -1,12 +1,9 @@
-## Leira PixelFX beta 1.7.55 (testowa)
+## Hi-Bit Touring Sedan
 
-Mała aktualizacja (bez reinstalacji). Najpierw trafia do administratora; dla wszystkich po kliknięciu „Opublikuj dla wszystkich”.
+• Hi-Bit Touring Sedan: model 3D z kolorem karoserii, otwieranymi drzwiami, maską i bagażnikiem, światłami, kierunkowskazami i wycieraczką.
+• Wolniejszy obrót z pauzą oraz ręczne oglądanie myszką, także od spodu. Dzień i noc oraz deszcz i śnieg. Pobranie modelu GLB z danymi w ZIP, bez PNG.
 
-- Suwaki parametrów: w 23 efektach z paczki 244 zakres suwaka jest teraz ograniczony do tego, co efekt naprawdę pokazuje. Poziomy, rangi i gwiazdki: Loot box rarity reveal rarity 0–4, Rank emblem promotion rank 1–4, Rating stars fill stars 0–3, Level goal complete stars 0–3, Star rank up stars 1–5, Lives heart regen lives 1–5, Level badge merge level 1–8. Liczby: Daily reward calendar today 1–7, Lock pick pins 2–6, Chain merge count 2–6, Coin stack merge coins 2–8, Jackpot merge coins 3–12, Rune circle fusion runes 3–6, Spiral fuse count 2–8, Energy refill cells 2–8, Stone block break hits 1–4. Liczba cząsteczek w dropach: Boss fountain 3–48, Coin shower 1–40, Gem scatter 1–14, Magnet collect 1–16, Pouch spill 1–20, Vacuum loot 1–24, XP orb shower 1–48.
-- To samo dla innych efektów z paczki 244, w których kod ma jasny limit: Combo meter steps 2–5, Cross clear size 5–7, Line clear horizontal row 0–4, Line clear vertical col 0–4, Fireworks row clear row 0–2, Coin shower spread 8–64, Drop epic height 50–160, Drop legendary height 60–176, Drop rare height 40–150, Idle loot loop height 16–80, Sword stuck height 40–104.
-- Same efekty się nie zmieniły: zapisane albo zaimportowane wartości powyżej limitu nadal działają i są przycinane tak jak dotąd. Wartości domyślne bez zmian. Item upgrade nadal działa od +1 do +10 (suwak levels 1–10). Ogólna zasada zakresu suwaków dla pozostałych efektów bez zmian.
-- Item upgrade: suwak „levels” działa teraz aż do +10 (wcześniej efekt kończył się na +4). Każdy poziom dostaje swój puls i etykietę +N, a kolor miecza, poświaty i pierścienia przechodzi o jeden stopień rzadkości wyżej: +1 zielony, +2 niebieski, +3 fioletowy, +4 złoty (bez zmian), +5 czerwony, +6 różowy, +7 cyjan, +8 tęczowy, +9 biały żar, +10 pryzmatyczny (biały z fioletem, magentą, złotem i turkusem).
-- Item upgrade: przy levels 5–10 efekt jest dłuższy o 0,55 s na każdy poziom powyżej +4 (5: 4,35 s, 10: 7,1 s), żeby zmieściły się wszystkie pulsy i końcowy napis SUCCESS. Przy levels 1–4 wygląd i długość 3,8 s (115 klatek) zostają dokładnie jak wcześniej. Eksport ZIP/PNG też uwzględnia dłuższą długość.
-- Zmiany z 1.7.54 i 1.7.53 zostają: Item upgrade działa do +10, lista „historia zmian” pokazuje tylko 10 najnowszych wersji.
+• Hi-Bit Touring Sedan: 3D model with adjustable paint, opening doors, hood and trunk, lights, indicators and wiper.
+• Slower turntable with pause, drag to orbit (including underneath), day and night, rain and snow. GLB model and data in ZIP, no PNG.
 
-Instalatory programu 1.4.0 (Mac, Windows, Linux) są w wydaniu [beta 1.7.23](https://github.com/Leira-Studio/leira-pixelfx/releases/tag/beta-1.7.23).
+Draft for administrator testing.
