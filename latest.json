@@ -29,20 +29,20 @@
     }
   },
   "web": {
-    "version": "1.7.60",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.60/leira-web-1.7.60.html",
-    "sha256": "207640e8cf70650e8f7a5f136695f19a7d8ab980975e90892b4370b2b7b854f4",
-    "size": 14739873,
+    "version": "1.7.61",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.61/leira-web-1.7.61.html",
+    "sha256": "a283a750852dd963a74e7647a9259b4157408efd75fd9496912228125c1d4e78",
+    "size": 14744762,
     "minShell": "1.4.0",
     "notes": {
-      "pl": "• Hi-Bit Touring Sedan: ZIP auta zawiera teraz także 48 klatek PNG, arkusz z metadanymi i osiem osobnych kierunków. Przezroczyste tło, wybrany lakier, GLB nadal w paczce.",
-      "en": "• Hi-Bit Touring Sedan: The car ZIP now also includes 48 PNG frames, an atlas with metadata and eight direction sprites. Transparent backgrounds and selected paint; GLB is still included.",
-      "de": "• Hi-Bit Touring Sedan: Die Auto-ZIP-Datei enthält jetzt auch 48 PNG-Bilder, einen Atlas und acht Blickrichtungen. Transparenter Hintergrund; GLB bleibt enthalten.",
-      "fr": "• Hi-Bit Touring Sedan: Le ZIP de la voiture inclut désormais 48 PNG, un atlas et huit directions. Fond transparent et GLB conservé.",
-      "es": "• Hi-Bit Touring Sedan: El ZIP del coche incluye 48 PNG, un atlas y ocho direcciones. Fondo transparente y modelo GLB incluido.",
-      "ru": "• Hi-Bit Touring Sedan: В ZIP добавлены 48 кадров PNG, атлас и восемь направлений. Фон прозрачный, GLB остаётся в комплекте.",
-      "zh": "• Hi-Bit Touring Sedan: 汽车 ZIP 新增 48 张透明 PNG、图集和 8 个方向。保留 GLB。",
-      "ja": "• Hi-Bit Touring Sedan: 車のZIPに透明PNG 48枚、アトラス、8方向の画像を追加。GLBも引き続き同梱。"
+      "pl": "• Widoczne kafelki pokazują kręcące się kropki podczas wczytywania. Podglądy uruchamiają się stopniowo po przewinięciu, a poza ekranem animacje nie są odtwarzane.",
+      "en": "• Visible tiles show a dotted loading spinner. Previews start gradually after scrolling, and off-screen tiles do not animate.",
+      "de": "• Sichtbare Kacheln zeigen beim Laden einen Punktekreis. Vorschauen starten schrittweise nach dem Scrollen und werden außerhalb des Bildschirms nicht animiert.",
+      "fr": "• Les vignettes visibles affichent un cercle de points pendant le chargement. Les aperçus démarrent progressivement après le défilement et ne sont pas animés hors écran.",
+      "es": "• Las tarjetas visibles muestran un círculo de puntos al cargar. Las vistas previas se inician poco a poco tras desplazarse y no se animan fuera de pantalla.",
+      "ru": "• На видимых плитках при загрузке вращаются точки. После прокрутки предпросмотры запускаются постепенно, а за пределами экрана не воспроизводятся.",
+      "zh": "• 可见卡片加载时显示旋转圆点。滚动结束后预览逐个启动，屏幕外的卡片不播放动画。",
+      "ja": "• 表示中のタイルには読み込み中に点のスピナーが表示されます。スクロール後に順次プレビューを開始し、画面外では再生しません。"
     }
   }
 }

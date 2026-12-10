@@ -1,7 +1,7 @@
-## Hi-Bit Touring Sedan
+## Leira PixelFX 1.7.61
 
-• Hi-Bit Touring Sedan: ZIP auta zawiera teraz także 48 klatek PNG, arkusz z metadanymi i osiem osobnych kierunków. Przezroczyste tło, wybrany lakier, GLB nadal w paczce.
+Widoczne kafelki pokazują kręcące się kropki podczas wczytywania. Podglądy uruchamiają się stopniowo po przewinięciu, a poza ekranem animacje nie są odtwarzane.
 
-• Hi-Bit Touring Sedan: The car ZIP now also includes 48 PNG frames, an atlas with metadata and eight direction sprites. Transparent backgrounds and selected paint; GLB is still included.
+Visible tiles show a dotted loading spinner. Previews start gradually after scrolling, and off-screen tiles do not animate.
 
-Draft for administrator testing.
+Test dla administratora. Bez automatycznej publikacji dla wszystkich.
