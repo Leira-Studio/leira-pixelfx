@@ -14,6 +14,6 @@ See LICENSE-PixelifySans-OFL.txt.
 
 **Leira Studio.** The application shell, user interface, and effects marked as Leira (id prefixes original/ and merge/,
 plus additional moves and status effects not in the upstream pixelfx catalog) are © 2026 Leira Studio.
-The 244 upstream pixelfx effects and the 70 pack70 effects (ids pack70-*, built on the pixelfx library) remain MIT-licensed as above. OpenGameArt sprite sheets are CC0 (see CREDITS-OpenGameArt.txt).
+The 245 upstream pixelfx effects and the 70 pack70 effects (ids pack70-*, built on the pixelfx library) remain MIT-licensed as above. OpenGameArt sprite sheets are CC0 (see CREDITS-OpenGameArt.txt).
 
 **Exports.** Sprites and animations made or exported with Leira PixelFX may be used free of charge, including in commercial games; see LICENSE.md.

@@ -29,20 +29,20 @@
     }
   },
   "web": {
-    "version": "1.7.62",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.62/leira-web-1.7.62.html",
-    "sha256": "534798899baf8019708246ee4985164ce1e60625cb0265105c6ec692adcce297",
-    "size": 14761521,
+    "version": "1.7.63",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.63/leira-web-1.7.63.html",
+    "sha256": "417d4d473ce3b100b32a5ad085ca4abd3373b3aa660536b73b99a3f1e5ff0b04",
+    "size": 14765246,
     "minShell": "1.4.0",
     "notes": {
-      "pl": "• Jasna licencja na komercyjne użycie eksportów: sprajty i animacje z programu możesz bezpłatnie używać w grach, także komercyjnych. Tekst jest w Ustawienia → Informacje → Licencje i w pliku LICENSE.md.\n• Każdy eksport ZIP ma teraz plik LICENSE.txt z licencją właściwą dla efektu (Leira, MIT albo CC0), a w CZYTAJ MNIE poprawiono linię licencji.\n• 70 efektów z paczki 70 nie ma już ikony L. Zostają w tym samym miejscu biblioteki.",
-      "en": "• Clear license for commercial use of exports: you may use sprites and animations from the program free of charge in games, including commercial ones. The text is in Settings → About → Licenses and in LICENSE.md.\n• Every ZIP export now contains a LICENSE.txt with the license that fits the effect (Leira, MIT or CC0), and the license line in the README was corrected.\n• The 70 effects of the 70 pack no longer show the L icon. They stay in the same place in the library.",
-      "de": "• Klare Lizenz für die kommerzielle Nutzung von Exporten: Sprites und Animationen aus dem Programm darfst du kostenlos in Spielen verwenden, auch kommerziell. Der Text steht unter Einstellungen → Informationen → Lizenzen und in LICENSE.md.\n• Jeder ZIP-Export enthält jetzt eine LICENSE.txt mit der passenden Lizenz des Effekts (Leira, MIT oder CC0); die Lizenzzeile in der README wurde korrigiert.\n• Die 70 Effekte des 70er-Pakets zeigen kein L-Symbol mehr. Sie bleiben an derselben Stelle in der Bibliothek.",
-      "fr": "• Licence claire pour l’usage commercial des exports : tu peux utiliser gratuitement les sprites et animations du programme dans des jeux, y compris commerciaux. Le texte se trouve dans Paramètres → Informations → Licences et dans LICENSE.md.\n• Chaque export ZIP contient maintenant un LICENSE.txt avec la licence adaptée à l’effet (Leira, MIT ou CC0), et la ligne de licence du fichier LISEZ-MOI a été corrigée.\n• Les 70 effets du pack de 70 n’affichent plus l’icône L. Ils restent au même endroit dans la bibliothèque.",
-      "es": "• Licencia clara para el uso comercial de las exportaciones: puedes usar gratis los sprites y animaciones del programa en juegos, también comerciales. El texto está en Ajustes → Información → Licencias y en LICENSE.md.\n• Cada exportación ZIP incluye ahora un LICENSE.txt con la licencia que corresponde al efecto (Leira, MIT o CC0), y se corrigió la línea de licencia del LÉEME.\n• Los 70 efectos del paquete de 70 ya no muestran el icono L. Siguen en el mismo lugar de la biblioteca.",
-      "ru": "• Понятная лицензия на коммерческое использование экспорта: спрайты и анимации из программы можно бесплатно использовать в играх, в том числе коммерческих. Текст находится в Настройки → Информация → Лицензии и в LICENSE.md.\n• Каждый ZIP-экспорт теперь содержит LICENSE.txt с лицензией, подходящей для эффекта (Leira, MIT или CC0); строка о лицензии в README исправлена.\n• У 70 эффектов из набора из 70 больше нет значка L. Они остаются на прежнем месте в библиотеке.",
-      "zh": "• 明确了导出内容的商业使用许可：程序导出的精灵图和动画可免费用于游戏，包括商业游戏。文本见 设置 → 信息 → 许可，以及 LICENSE.md。\n• 每个 ZIP 导出现在都包含 LICENSE.txt，写明该特效对应的许可（Leira、MIT 或 CC0），并修正了说明文件中的许可行。\n• 70 特效包中的 70 个特效不再显示 L 图标，它们在资料库中的位置不变。",
-      "ja": "• 書き出しの商用利用について明確なライセンスを追加しました。プログラムから書き出したスプライトとアニメーションは、商用を含むゲームで無料で使えます。本文は 設定 → 情報 → ライセンス と LICENSE.md にあります。\n• ZIP の書き出しすべてに、エフェクトに合ったライセンス（Leira、MIT、CC0）を記した LICENSE.txt が入るようになり、説明ファイルのライセンス行も修正しました。\n• 70 種エフェクトパックの 70 個から L アイコンを外しました。ライブラリ内の位置は変わりません。"
+      "pl": "• Nowy darmowy efekt z pixelfx.io: Spiral impact study w zakładce tajemne (arcane). Licencja MIT, bez ikony L. Biblioteka pixelfx.io ma teraz 245 efektów.",
+      "en": "• New free effect from pixelfx.io: Spiral impact study in the arcane tab. MIT license, no L icon. The pixelfx.io library now has 245 effects.",
+      "de": "• Neuer kostenloser Effekt von pixelfx.io: Spiral impact study im Reiter Arkan. MIT-Lizenz, ohne L-Symbol. Die pixelfx.io-Bibliothek hat jetzt 245 Effekte.",
+      "fr": "• Nouvel effet gratuit de pixelfx.io : Spiral impact study dans l’onglet arcanes. Licence MIT, sans icône L. La bibliothèque pixelfx.io compte maintenant 245 effets.",
+      "es": "• Nuevo efecto gratuito de pixelfx.io: Spiral impact study en la pestaña arcano. Licencia MIT, sin icono L. La biblioteca de pixelfx.io tiene ahora 245 efectos.",
+      "ru": "• Новый бесплатный эффект с pixelfx.io: Spiral impact study во вкладке «тайная магия». Лицензия MIT, без значка L. В библиотеке pixelfx.io теперь 245 эффектов.",
+      "zh": "• 新增来自 pixelfx.io 的免费特效：Spiral impact study，位于“奥术”分类。MIT 许可，无 L 图标。pixelfx.io 库现有 245 个特效。",
+      "ja": "• pixelfx.io の無料エフェクト Spiral impact study を「秘術」タブに追加しました。MIT ライセンスで、L アイコンはありません。pixelfx.io ライブラリは 245 個になりました。"
     }
   }
 }
