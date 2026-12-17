@@ -1,3 +1,11 @@
+## Leira PixelFX beta 1.7.66
+
+- Foldery uporządkowane: 32 nowe foldery z 1.7.64 scalone z Twoimi dotychczasowymi folderami według rodzaju efektu (ataki wręcz, ataki dystansowe, ataki magiczne, wybuchy i trafienia, leczenie i wzmocnienia, tarcze i obrona, statusy i klątwy, pułapki, ruchy postaci, otoczenie, pogoda). Zostały tylko dwa nowe foldery: „zwierzęta i potwory” oraz „tusz i kaligrafia”. Skille klas są nadal w zakładce Postać.
+- Warianty koloru: 50 efektów, które są tym samym efektem tylko w innym kolorze (złote i niebieskie ki, tusz i cynober, Krok Cienia / Krwawy Krok, Błysk Gromu / Złoty Przeskok), to teraz jeden kafelek. Kolor wybierasz w parametrach efektu opcją „wariant koloru” – działa w podglądzie i w eksporcie. Liczba kafelków spadła z 1912 do 1862.
+
+- Folders tidied: the 32 new folders from 1.7.64 were merged into your existing folders by effect type (melee attacks, ranged attacks, magic attacks, explosions and impacts, healing and buffs, shields and defense, statuses and curses, traps, character movement, environment, weather). Only two new folders remain: “animals and monsters” and “ink and calligraphy”. Class skills are still in the Character tab.
+- Color variants: 50 effects that are the same effect in another color (golden and blue ki, ink and vermilion, Shadow Step / Blood Step, Thunder Flash / Golden Blink) are now one tile each. Pick the color with the “color variant” option in the effect parameters – it applies to the preview and the export. Tiles went from 1912 to 1862.
+
 ## Leira PixelFX beta 1.7.65
 
 - Nowe efekty Leira: 240 skilli żywiołów, zwierząt i drzew oraz PixelForge – 9 klas postaci (155 skilli) i 649 efektów z przełącznikiem kamery Bok / Z góry / Skos. Razem 1044 nowych efektów z ikoną L i licencją Leira.
