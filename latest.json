@@ -29,20 +29,20 @@
     }
   },
   "web": {
-    "version": "1.7.68",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.68/leira-web-1.7.68.html",
-    "sha256": "4faa99a7e52afc1d1b96c6c9408c7d44fd0c2f71a9f2c5884b319d05198c8791",
-    "size": 16415700,
+    "version": "1.7.69",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.69/leira-web-1.7.69.html",
+    "sha256": "1dd6393a711c5f94e62edf3a7b702aea9e5298fc0adf5c80103b07f5c6d2b55a",
+    "size": 16433152,
     "minShell": "1.4.0",
     "notes": {
-      "pl": "• Usunięto na stałe z programu 482 efekty, które były w koszu (Ustawienia → Biblioteka → usunięte) – znikają u wszystkich użytkowników, nie tylko z listy kosza. Jeśli usunięty kafelek miał warianty koloru lub żywiołu, znikają razem z nim także wszystkie jego warianty. Liczba kafelków: 1422 → 940 (nowe kafelki z plakietką NEW: 554 → 181). Pozostałe efekty, foldery, postacie i poprawki z poprzednich wersji testowych są bez zmian.",
-      "en": "• Permanently removed 482 effects that were in the trash (Settings → Library → removed) from the program – they are gone for all users, not just from the trash list. If a removed tile had color or element variants, all of its variants are removed with it. Tiles: 1422 → 940 (new tiles with the NEW badge: 554 → 181). All remaining effects, folders, characters and fixes from the previous test versions are unchanged.",
-      "de": "• 482 Effekte, die im Papierkorb lagen (Einstellungen → Bibliothek → entfernt), wurden dauerhaft aus dem Programm entfernt – sie sind für alle Benutzer weg, nicht nur aus der Papierkorbliste. Hatte eine entfernte Kachel Farb- oder Elementvarianten, werden auch alle ihre Varianten mit entfernt. Kacheln: 1422 → 940 (neue Kacheln mit dem NEW-Abzeichen: 554 → 181). Alle übrigen Effekte, Ordner, Figuren und Korrekturen aus den vorherigen Testversionen bleiben unverändert.",
-      "fr": "• 482 effets qui se trouvaient dans la corbeille (Paramètres → Bibliothèque → supprimés) ont été retirés définitivement du programme – ils disparaissent pour tous les utilisateurs, pas seulement de la liste de la corbeille. Si une tuile supprimée avait des variantes de couleur ou d’élément, toutes ses variantes disparaissent avec elle. Tuiles : 1422 → 940 (nouvelles tuiles avec le badge NEW : 554 → 181). Tous les autres effets, dossiers, personnages et correctifs des versions de test précédentes restent inchangés.",
-      "es": "• Se eliminaron permanentemente del programa 482 efectos que estaban en la papelera (Ajustes → Biblioteca → eliminados); desaparecen para todos los usuarios, no solo de la lista de la papelera. Si una ficha eliminada tenía variantes de color o elemento, también desaparecen todas sus variantes. Fichas: 1422 → 940 (fichas nuevas con la insignia NEW: 554 → 181). Los demás efectos, carpetas, personajes y correcciones de las versiones de prueba anteriores no cambian.",
-      "ru": "• Из программы навсегда удалены 482 эффекта, которые находились в корзине (Настройки → Библиотека → удалённые): они исчезают у всех пользователей, а не только из списка корзины. Если у удалённой плитки были варианты цвета или стихии, вместе с ней удаляются и все её варианты. Плиток: 1422 → 940 (новых плиток со значком NEW: 554 → 181). Остальные эффекты, папки, персонажи и исправления из предыдущих тестовых версий не изменились.",
-      "zh": "• 已从程序中永久删除回收站（设置 → 素材库 → 已移除）中的 482 个效果——它们对所有用户都不再存在，而不仅是从回收站列表中移除。如果被删除的图块带有颜色或元素变体，其所有变体也会一并删除。图块数量：1422 → 940（带 NEW 标记的新图块：554 → 181）。其余效果、文件夹、角色以及之前测试版本的修复均保持不变。",
-      "ja": "• ごみ箱（設定 → ライブラリ → 削除済み）にあった 482 個のエフェクトをプログラムから完全に削除しました。ごみ箱の一覧だけでなく、すべてのユーザーの環境からなくなります。削除したタイルに色や属性のバリエーションがある場合は、そのバリエーションもすべて一緒に削除されます。タイル数：1422 → 940（NEW バッジ付きの新しいタイル：554 → 181）。残りのエフェクト、フォルダー、キャラクター、以前のテスト版の修正は変更ありません。"
+      "pl": "• Panel administratora (Ustawienia → administrator): dodano przycisk „Usuń trwale dla wszystkich”, który jednym kliknięciem usuwa na stałe efekty z kosza u wszystkich użytkowników (wraz z wariantami koloru/żywiołu). Lista zapisywana jest w features.json wyłącznie za pomocą lokalnego tokenu GitHuba administratora, a po zapisaniu kosz czyści się automatycznie.",
+      "en": "• Admin panel (Settings → administrator): added a “Permanently delete for everyone” button that permanently removes trashed effects for all users in one click (including color/element variants). The list is saved to features.json exclusively using the admin’s local GitHub token, and local trash is cleared automatically after saving.",
+      "de": "• Admin-Panel (Einstellungen → Administrator): Schaltfläche „Für alle dauerhaft löschen“ hinzugefügt, mit der Effekte aus dem Papierkorb mit einem Klick dauerhaft für alle Benutzer entfernt werden (einschließlich Farb-/Elementvarianten). Die Liste wird ausschließlich über den lokalen GitHub-Token des Administrators in features.json gespeichert und der Papierkorb danach automatisch geleert.",
+      "fr": "• Panneau administrateur (Paramètres → administrateur) : ajout du bouton « Supprimer définitivement pour tous » permettant de retirer définitivement les effets de la corbeille pour tous les utilisateurs en un clic (y compris les variantes de couleur/d’élément). La liste est enregistrée dans features.json uniquement avec le jeton GitHub local de l’administrateur, puis la corbeille locale est vidée automatiquement.",
+      "es": "• Panel de administración (Ajustes → administrador): se añadió el botón «Eliminar permanentemente para todos» para quitar definitivamente los efectos de la papelera para todos los usuarios en un clic (incluidas las variantes de color/elemento). La lista se guarda en features.json exclusivamente con el token local de GitHub del administrador y la papelera local se vacía automáticamente al guardar.",
+      "ru": "• Панель администратора (Настройки → администратор): добавлена кнопка «Удалить навсегда для всех», которая в один клик безвозвратно удаляет эффекты из корзины у всех пользователей (вместе с вариантами цвета/стихии). Список сохраняется в features.json исключительно с помощью локального токена GitHub администратора, а локальная корзина автоматически очищается после сохранения.",
+      "zh": "• 管理员面板（设置 → 管理员）：新增“为所有人永久删除”按钮，一键即可为所有用户永久移除回收站中的特效（包括颜色/元素变体）。列表仅使用管理员本地的 GitHub 令牌保存到 features.json，保存后本地回收站会自动清空。",
+      "ja": "• 管理パネル（設定 → 管理者）：ごみ箱のエフェクトをワンクリックで全ユーザーから完全に削除する「全員から完全に削除」ボタンを追加しました（色・属性のバリエーションも含む）。リストは管理者のローカル GitHub トークンのみを使って features.json に保存され、保存後にローカルのごみ箱が自動的に空になります。"
     }
   }
 }

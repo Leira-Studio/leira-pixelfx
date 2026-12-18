@@ -1,3 +1,9 @@
+## Leira PixelFX beta 1.7.69
+
+- Panel administratora (Ustawienia → administrator): dodano przycisk „Usuń trwale dla wszystkich”, który jednym kliknięciem usuwa na stałe efekty z Twojego kosza (Ustawienia → Biblioteka → usunięte) u wszystkich użytkowników – razem z ich wariantami koloru/żywiołu. Lista zapisywana jest w features.json wyłącznie przy użyciu lokalnego tokenu GitHuba administratora (leira.ghToken), a po zapisaniu kosz automatycznie się czyści. Pozostałe 940 kafelków (NEW: 181) i poprawki z beta-1.7.68 bez zmian.
+
+- Admin panel (Settings → administrator): added a “Permanently delete for everyone” button that permanently removes effects in your trash (Settings → Library → removed) for all users in one click – including their color/element variants. The list is saved to features.json exclusively using the admin’s local-only GitHub token (leira.ghToken), and local trash is cleared automatically on success. All 940 tiles (NEW: 181) and fixes from beta-1.7.68 remain unchanged.
+
 ## Leira PixelFX beta 1.7.68
 
 - Usunięto na stałe z programu 482 efekty, które były w koszu (Ustawienia → Biblioteka → usunięte) – znikają u wszystkich użytkowników, nie tylko z listy kosza. Jeśli usunięty kafelek miał warianty koloru lub żywiołu, znikają razem z nim także wszystkie jego warianty. Liczba kafelków: 1422 → 940 (nowe kafelki z plakietką NEW: 554 → 181). Pozostałe efekty, foldery, postacie i poprawki z poprzednich wersji testowych są bez zmian.
