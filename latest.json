@@ -29,26 +29,26 @@
     }
   },
   "web": {
-    "version": "1.7.70",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.70/leira-web-1.7.70.html",
-    "sha256": "2da5cf4ce65c4dfd54a2b6cbe27b9d29adf9d477f3563148ff013cda94279917",
-    "size": 16760072,
+    "version": "1.7.71",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.71/leira-web-1.7.71.html",
+    "sha256": "34c6b6feaf98a48a9935feeac0faab72f6767f703085e2e7c81ecb4f05718ca4",
+    "size": 16765561,
     "minShell": "1.4.0",
     "notes": {
-      "pl": "• Dodano 6 nowych języków (łącznie 14): koreański, portugalski brazylijski, włoski, ukraiński, turecki i chiński tradycyjny — przetłumaczono cały interfejs, nazwy wszystkich efektów, foldery, opcje, warianty, klasy, panel administratora, licencję eksportów oraz podgląd 3D, a także dodano automatyczne rozpoznawanie języka przeglądarki (w tym zh-TW/zh-HK vs zh-CN oraz pt-BR/pt-PT) i pikselowe flagi.",
-      "en": "• Added 6 new languages (14 total): Korean, Brazilian Portuguese, Italian, Ukrainian, Turkish, and Traditional Chinese — translated the entire UI, all effect names, folders, options, color/element variants, character classes, admin panel, export license, and 3D preview, with automatic browser locale detection (including zh-TW/zh-HK vs zh-CN and pt-BR/pt-PT) and pixel-art flags.",
-      "de": "• 6 neue Sprachen hinzugefügt (insgesamt 14): Koreanisch, Brasilianisches Portugiesisch, Italienisch, Ukrainisch, Türkisch und Traditionelles Chinesisch — gesamte Oberfläche, alle Effektnamen, Ordner, Optionen, Varianten, Klassen, Admin-Panel, Exportlizenz und 3D-Vorschau übersetzt, inkl. automatischer Browser-Spracherkennung und Pixel-Flaggen.",
-      "fr": "• Ajout de 6 nouvelles langues (14 au total) : coréen, portugais brésilien, italien, ukrainien, turc et chinois traditionnel — traduction complète de l’interface, de tous les noms d’effets, dossiers, options, variantes, classes, panneau administrateur, licence d’export et aperçu 3D, avec détection automatique de la langue du navigateur et drapeaux pixel-art.",
-      "es": "• Se añadieron 6 nuevos idiomas (14 en total): coreano, portugués brasileño, italiano, ucraniano, turco y chino tradicional — traducción completa de la interfaz, todos los nombres de efectos, carpetas, opciones, variantes, clases, panel de administración, licencia de exportación y vista 3D, con detección automática del idioma del navegador y banderas pixel-art.",
-      "ru": "• Добавлено 6 новых языков (всего 14): корейский, бразильский португальский, итальянский, украинский, турецкий и традиционный китайский — переведены весь интерфейс, названия всех эффектов, папки, параметры, варианты, классы, панель администратора, лицензия экспорта и 3D-просмотр, добавлено автоопределение языка браузера и пиксельные флаги.",
-      "zh": "• 新增 6 种语言（共 14 种）：韩语、巴西葡萄牙语、意大利语、乌克兰语、土耳其语和繁体中文——完整翻译了全部界面、所有特效名称、文件夹、选项、变体、职业、管理员面板、导出许可与 3D 预览，并支持浏览器语言自动识别和像素风国旗。",
-      "ja": "• 6言語を新たに追加（計14言語）：韓国語、ブラジルポルトガル語、イタリア語、ウクライナ語、トルコ語、繁体字中国語。UI全体、全エフェクト名、フォルダ、オプション、バリエーション、クラス、管理パネル、書き出しライセンス、3Dプレビューを完全翻訳し、ブラウザ言語の自動判定とピクセルアート国旗を追加しました。",
-      "ko": "• 6개 새 언어 추가(총 14개): 한국어, 브라질 포르투갈어, 이탈리아어, 우크라이나어, 튀르키예어, 번체 중국어 — 전체 UI, 모든 이펙트 이름, 폴더, 옵션, 변형, 클래스, 관리자 패널, 내보내기 라이선스, 3D 미리보기를 모두 번역하고 브라우저 언어 자동 감지 및 픽셀 아트 국기를 추가했습니다.",
-      "pt-BR": "• Adicionados 6 novos idiomas (14 no total): coreano, português do Brasil, italiano, ucraniano, turco e chinês tradicional — toda a interface, nomes de todos os efeitos, pastas, opções, variantes, classes, painel do administrador, licença de exportação e prévia 3D foram traduzidos, com detecção automática do idioma do navegador e bandeiras em pixel art.",
-      "it": "• Aggiunte 6 nuove lingue (14 in totale): coreano, portoghese brasiliano, italiano, ucraino, turco e cinese tradizionale — tradotti l'intera interfaccia, tutti i nomi degli effetti, cartelle, opzioni, varianti, classi, pannello amministratore, licenza di esportazione e anteprima 3D, con rilevamento automatico della lingua del browser e bandiere in pixel art.",
-      "uk": "• Додано 6 нових мов (разом 14): корейська, бразильська португальська, італійська, українська, турецька та традиційна китайська — перекладено весь інтерфейс, назви всіх ефектів, папки, параметри, варіанти, класи, панель адміністратора, ліцензію експорту та 3D-перегляд, додано автовизначення мови браузера і піксельні прапори.",
-      "tr": "• 6 yeni dil eklendi (toplam 14): Korece, Brezilya Portekizcesi, İtalyanca, Ukraynaca, Türkçe ve Geleneksel Çince — tüm arayüz, tüm efekt adları, klasörler, seçenekler, varyantlar, sınıflar, yönetici paneli, dışa aktarma lisansı ve 3D önizleme çevrildi; otomatik tarayıcı dili algılama ve piksel sanat bayraklar eklendi.",
-      "zh-TW": "• 新增 6 種語言（共 14 種）：韓語、巴西葡萄牙語、義大利語、烏克蘭語、土耳其語與繁體中文——完整翻譯全部介面、所有特效名稱、資料夾、選項、變體、職業、管理員面板、匯出授權與 3D 預覽，並支援瀏覽器語系自動偵測與像素風旗幟。"
+      "pl": "• Naprawiono chwilowe skurczenie podłogi w kafelkach i scenach Biblioteki przy powrocie z zakładki Postać lub innych zakładek — kafelki nie przeliczają już układu przy ukrytej Bibliotece (0×0) i od pierwszej klatki rysują się w pełnych proporcjach.",
+      "en": "• Fixed a brief shrunk-floor flash in Library tiles and scenes when returning from the Character tab or other tabs — tiles no longer relayout to fallback proportions while the Library is hidden (0×0) and render at full width from the very first frame.",
+      "de": "• Ein kurzes Zusammenschrumpfen des Bodens in Bibliotheks-Kacheln und Szenen beim Zurückwechseln aus dem Charakter-Tab oder anderen Tabs wurde behoben — Kacheln berechnen ihr Layout nicht mehr bei ausgeblendeter Bibliothek (0×0) und werden ab dem ersten Frame korrekt dargestellt.",
+      "fr": "• Correction d’un bref rétrécissement du sol dans les vignettes et scènes de la Bibliothèque lors du retour depuis l’onglet Personnage ou d’autres onglets — les vignettes ne recalculent plus leur mise en page lorsque la Bibliothèque est masquée (0×0) et s’affichent correctement dès la première image.",
+      "es": "• Corregido un breve encogimiento del suelo en las tarjetas y escenas de la Biblioteca al volver desde la pestaña Personaje u otras pestañas — las tarjetas ya no recalculan su diseño con la Biblioteca oculta (0×0) y se muestran con sus proporciones completas desde el primer fotograma.",
+      "ru": "• Исправлено кратковременное сжатие пола в плитках и сценах Библиотеки при возврате со вкладки «Персонаж» или других вкладок — плитки больше не пересчитывают пропорции при скрытой Библиотеке (0×0) и отображаются корректно с первого кадра.",
+      "zh": "• 修复了从“角色”或其他标签页切回“图库”时，场景和卡片地板短暂收缩的问题——图库隐藏（0×0）时不再按默认比例重排，首帧即可按正确比例完整显示。",
+      "ja": "• 「キャラクター」や他のタブから「ライブラリ」へ戻った際に、タイルやシーンの床が一瞬縮んで見える不具合を修正しました。ライブラリ非表示（0×0）時の誤った再レイアウトを防ぎ、最初のフレームから正しい比率で描画します。",
+      "ko": "• 캐릭터 탭이나 다른 탭에서 라이브러리로 돌아올 때 타일과 씬의 바닥이 잠시 줄어들어 보이던 문제를 수정했습니다. 라이브러리가 숨겨진 상태(0×0)에서 잘못된 비율로 다시 배치되지 않으며 첫 프레임부터 올바른 비율로 표시됩니다.",
+      "pt-BR": "• Corrigido o breve encolhimento do chão nos cards e cenas da Biblioteca ao voltar da aba Personagem ou de outras abas — os cards não recalculam mais o layout com a Biblioteca oculta (0×0) e são exibidos nas proporções corretas desde o primeiro quadro.",
+      "it": "• Risolto il breve restringimento del pavimento nei riquadri e nelle scene della Libreria tornando dalla scheda Personaggio o da altre schede — i riquadri non ricalcolano più il layout con la Libreria nascosta (0×0) e vengono disegnati subito nelle proporzioni corrette.",
+      "uk": "• Виправлено короткочасне стиснення підлоги у плитках і сценах Бібліотеки під час повернення з вкладки «Персонаж» або інших вкладок — плитки більше не перераховують пропорції при прихованій Бібліотеці (0×0) і відображаються коректно з першого кадру.",
+      "tr": "• Karakter sekmesinden veya diğer sekmelerden Kütüphane’ye dönerken kart ve sahnelerdeki zeminin anlık olarak küçülmesi düzeltildi — Kütüphane gizliyken (0×0) kartlar artık yanlış oranda yeniden düzenlenmiyor ve ilk kareden itibaren doğru oranlarla çiziliyor.",
+      "zh-TW": "• 修復了從「角色」或其他分頁切回「圖庫」時，場景與卡片地板短暫縮小的問題——圖庫隱藏（0×0）時不再以預設比例重排，從第一幀起即以正確比例完整顯示。"
     }
   }
 }
