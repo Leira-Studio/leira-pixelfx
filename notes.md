@@ -1,3 +1,9 @@
+## Leira PixelFX beta 1.7.68
+
+- Usunięto na stałe z programu 482 efekty, które były w koszu (Ustawienia → Biblioteka → usunięte) – znikają u wszystkich użytkowników, nie tylko z listy kosza. Jeśli usunięty kafelek miał warianty koloru lub żywiołu, znikają razem z nim także wszystkie jego warianty. Liczba kafelków: 1422 → 940 (nowe kafelki z plakietką NEW: 554 → 181). Pozostałe efekty, foldery, postacie i poprawki z poprzednich wersji testowych są bez zmian.
+
+- Permanently removed 482 effects that were in the trash (Settings → Library → removed) from the program – they are gone for all users, not just from the trash list. If a removed tile had color or element variants, all of its variants are removed with it. Tiles: 1422 → 940 (new tiles with the NEW badge: 554 → 181). All remaining effects, folders, characters and fixes from the previous test versions are unchanged.
+
 ## Leira PixelFX beta 1.7.67
 
 - Naprawione animacje skilli klas: usuwanie podbiegania z 1.7.65 było za szerokie i w 51 skillach zmieniało też własny ruch postaci (doskoki, szarże w powidokach, teleporty, podejścia i kroki w trakcie skilla), przez co np. Wojownik Ki · Szarża Ki stał od początku przy manekinie zamiast ładować aurę w miejscu startu i dopiero potem doskoczyć. Teraz znika tylko ogólne podbieganie przed skillem i odskok po nim, a cały ruch i efekty samego skilla są takie jak w oryginale. Warianty koloru i żywiołu: całe rodziny tych samych efektów w różnych kolorach lub żywiołach (np. Linia kolców, Rozbłysk trafienia, Wybuch, Seria wybuchów – po 12 wariantów, także złote i niebieskie ki) są teraz jednym kafelkiem z opcją „wariant koloru / żywioł” w parametrach, która działa w podglądzie i w eksporcie. Doszło też 6 cynobrowych wersji skilli Malarza tuszu (Karp, Motyle, Cięcie kaligrafii, Ensō, Pieczęć hanko, Bambusowy gaj) jako wariant w kafelku skilla. Nowe kafelki: 994 → 554, wszystkie kafelki: 1862 → 1422.
