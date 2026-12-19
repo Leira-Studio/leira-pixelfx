@@ -29,26 +29,26 @@
     }
   },
   "web": {
-    "version": "1.7.71",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.71/leira-web-1.7.71.html",
-    "sha256": "34c6b6feaf98a48a9935feeac0faab72f6767f703085e2e7c81ecb4f05718ca4",
-    "size": 16765561,
+    "version": "1.7.72",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.72/leira-web-1.7.72.html",
+    "sha256": "73adf517a42a12f39817c27d09f1ac7db22bb8103f08712ceb4401a3f5b652f3",
+    "size": 16770697,
     "minShell": "1.4.0",
     "notes": {
-      "pl": "• Naprawiono chwilowe skurczenie podłogi w kafelkach i scenach Biblioteki przy powrocie z zakładki Postać lub innych zakładek — kafelki nie przeliczają już układu przy ukrytej Bibliotece (0×0) i od pierwszej klatki rysują się w pełnych proporcjach.",
-      "en": "• Fixed a brief shrunk-floor flash in Library tiles and scenes when returning from the Character tab or other tabs — tiles no longer relayout to fallback proportions while the Library is hidden (0×0) and render at full width from the very first frame.",
-      "de": "• Ein kurzes Zusammenschrumpfen des Bodens in Bibliotheks-Kacheln und Szenen beim Zurückwechseln aus dem Charakter-Tab oder anderen Tabs wurde behoben — Kacheln berechnen ihr Layout nicht mehr bei ausgeblendeter Bibliothek (0×0) und werden ab dem ersten Frame korrekt dargestellt.",
-      "fr": "• Correction d’un bref rétrécissement du sol dans les vignettes et scènes de la Bibliothèque lors du retour depuis l’onglet Personnage ou d’autres onglets — les vignettes ne recalculent plus leur mise en page lorsque la Bibliothèque est masquée (0×0) et s’affichent correctement dès la première image.",
-      "es": "• Corregido un breve encogimiento del suelo en las tarjetas y escenas de la Biblioteca al volver desde la pestaña Personaje u otras pestañas — las tarjetas ya no recalculan su diseño con la Biblioteca oculta (0×0) y se muestran con sus proporciones completas desde el primer fotograma.",
-      "ru": "• Исправлено кратковременное сжатие пола в плитках и сценах Библиотеки при возврате со вкладки «Персонаж» или других вкладок — плитки больше не пересчитывают пропорции при скрытой Библиотеке (0×0) и отображаются корректно с первого кадра.",
-      "zh": "• 修复了从“角色”或其他标签页切回“图库”时，场景和卡片地板短暂收缩的问题——图库隐藏（0×0）时不再按默认比例重排，首帧即可按正确比例完整显示。",
-      "ja": "• 「キャラクター」や他のタブから「ライブラリ」へ戻った際に、タイルやシーンの床が一瞬縮んで見える不具合を修正しました。ライブラリ非表示（0×0）時の誤った再レイアウトを防ぎ、最初のフレームから正しい比率で描画します。",
-      "ko": "• 캐릭터 탭이나 다른 탭에서 라이브러리로 돌아올 때 타일과 씬의 바닥이 잠시 줄어들어 보이던 문제를 수정했습니다. 라이브러리가 숨겨진 상태(0×0)에서 잘못된 비율로 다시 배치되지 않으며 첫 프레임부터 올바른 비율로 표시됩니다.",
-      "pt-BR": "• Corrigido o breve encolhimento do chão nos cards e cenas da Biblioteca ao voltar da aba Personagem ou de outras abas — os cards não recalculam mais o layout com a Biblioteca oculta (0×0) e são exibidos nas proporções corretas desde o primeiro quadro.",
-      "it": "• Risolto il breve restringimento del pavimento nei riquadri e nelle scene della Libreria tornando dalla scheda Personaggio o da altre schede — i riquadri non ricalcolano più il layout con la Libreria nascosta (0×0) e vengono disegnati subito nelle proporzioni corrette.",
-      "uk": "• Виправлено короткочасне стиснення підлоги у плитках і сценах Бібліотеки під час повернення з вкладки «Персонаж» або інших вкладок — плитки більше не перераховують пропорції при прихованій Бібліотеці (0×0) і відображаються коректно з першого кадру.",
-      "tr": "• Karakter sekmesinden veya diğer sekmelerden Kütüphane’ye dönerken kart ve sahnelerdeki zeminin anlık olarak küçülmesi düzeltildi — Kütüphane gizliyken (0×0) kartlar artık yanlış oranda yeniden düzenlenmiyor ve ilk kareden itibaren doğru oranlarla çiziliyor.",
-      "zh-TW": "• 修復了從「角色」或其他分頁切回「圖庫」時，場景與卡片地板短暫縮小的問題——圖庫隱藏（0×0）時不再以預設比例重排，從第一幀起即以正確比例完整顯示。"
+      "pl": "• Naprawiono zmianę koloru efektu (paleta, odcień, przebarwienie) w nowych umiejętnościach klasowych — przebarwienie działa teraz wyłącznie na sam efekt, a postać, manekin i tło (również w kamerze z góry i izometrycznej) pozostają w oryginalnych kolorach.",
+      "en": "• Fixed effect color (palette presets, hue, tint) on class skill effects — recoloring now applies strictly to the effect itself while the character, dummy, and background (including top-down and isometric cameras) keep their original colors.",
+      "de": "• Die Effektfarbe (Paletten-Presets, Farbton, Tönung) bei den neuen Klassenfähigkeiten wurde korrigiert — die Umfärbung wirkt jetzt ausschließlich auf den Effekt selbst, während Figur, Dummy und Hintergrund (auch in Top-Down- und Isometrie-Kamera) ihre Originalfarben behalten.",
+      "fr": "• Correction de la couleur d’effet (palettes prédéfinies, teinte, coloration) sur les nouvelles compétences de classe — la recoloration s’applique désormais uniquement à l’effet lui-même, tandis que le personnage, le mannequin et l’arrière-plan (y compris en vue de dessus et isométrique) conservent leurs couleurs d’origine.",
+      "es": "• Corregido el color del efecto (paletas predefinidas, tono, tinte) en las nuevas habilidades de clase — el recoloreado ahora afecta únicamente al efecto, manteniendo intactos los colores originales del personaje, el muñeco y el fondo (incluso en cámara cenital e isométrica).",
+      "ru": "• Исправлено изменение цвета эффекта (готовые палитры, оттенок, тонирование) в новых классовых навыках — перекрашивание теперь применяется только к самому эффекту, а персонаж, манекен и фон (включая вид сверху и изометрию) сохраняют исходные цвета.",
+      "zh": "• 修复了新职业技能特效中“特效颜色”（预设调色板、色相、着色）同时改变角色和假人颜色的问题——现在仅对特效本身重新着色，角色、假人和背景（包括俯视和等距视角地板）均保持原色。",
+      "ja": "• 新しいクラススキルのエフェクトで「エフェクトの色」（プリセットパレット・色相・色合い）を変更した際にキャラクターやダミーまで変色する不具合を修正しました。エフェクト本体のみが着色され、キャラクター・ダミー・背景（トップダウン／アイソメトリック床を含む）は元の色を保ちます。",
+      "ko": "• 새 클래스 스킬 이펙트에서 ‘이펙트 색상’(프리셋 팔레트, 색조, 틴트) 변경 시 캐릭터와 허수아비까지 함께 변색되던 문제를 수정했습니다. 이제 이펙트 자체에만 색상이 적용되며 캐릭터, 허수아비, 배경(탑다운·아이소메트릭 바닥 포함)은 원래 색상을 유지합니다.",
+      "pt-BR": "• Corrigida a cor do efeito (paletas predefinidas, matiz, tonalidade) nas novas habilidades de classe — a recoloração agora afeta apenas o efeito em si, mantendo as cores originais do personagem, do boneco e do fundo (incluindo câmeras de cima e isométrica).",
+      "it": "• Risolto il problema del colore effetto (tavolozze predefinite, tonalità, tinta) nelle nuove abilità di classe — la ricolorazione ora si applica solo all’effetto, lasciando invariati i colori originali di personaggio, manichino e sfondo (incluse le visuali dall’alto e isometrica).",
+      "uk": "• Виправлено зміну кольору ефекту (готові палітри, відтінок, тонування) у нових класових уміннях — перефарбування тепер діє лише на сам ефект, а персонаж, манекен і фон (зокрема у видах зверху та ізометрії) зберігають оригінальні кольори.",
+      "tr": "• Yeni sınıf yeteneği efektlerinde efekt rengi (hazır paletler, ton, renklendirme) değiştirildiğinde karakter ve mankenin de renklenmesi düzeltildi — yeniden renklendirme artık yalnızca efektin kendisine uygulanır; karakter, manken ve arka plan (üstten ve izometrik kameralar dahil) orijinal renklerini korur.",
+      "zh-TW": "• 修復了新職業技能特效中「特效顏色」（預設調色盤、色相、著色）同時改變角色與假人顏色的問題——現在僅對特效本身重新著色，角色、假人與背景（包含俯視與等距視角地板）皆維持原始顏色。"
     }
   }
 }
