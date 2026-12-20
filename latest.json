@@ -29,26 +29,26 @@
     }
   },
   "web": {
-    "version": "1.7.75",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.75/leira-web-1.7.75.html",
-    "sha256": "abb44f30015f9f921b73271df2b28034a9755847f94e81d53e6eca0c6828a5ea",
-    "size": 17449974,
+    "version": "1.7.76",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.76/leira-web-1.7.76.html",
+    "sha256": "9c0ec5a262c8f7b815200c3466b572ab12929aa5da035e55470d62da639f6a79",
+    "size": 17454441,
     "minShell": "1.4.0",
     "notes": {
-      "pl": "• Efekt Przypływ płomieni jest teraz pokazywany w kafelku Biblioteki z kamery z góry — w panelu efektu nadal możesz wybrać dowolną kamerę.",
-      "en": "• The Flame Tide effect is now previewed in its Library tile from the top camera — you can still pick any camera in the effect panel.",
-      "de": "• Der Effekt Flammenflut wird in seiner Bibliothekskachel jetzt aus der Draufsicht-Kamera gezeigt — im Effektbereich kannst du weiterhin jede Kamera wählen.",
-      "fr": "• L'effet Marée de flammes est désormais prévisualisé dans sa vignette de la Bibliothèque avec la caméra du dessus — vous pouvez toujours choisir n'importe quelle caméra dans le panneau de l'effet.",
-      "es": "• El efecto Marea de llamas ahora se muestra en su mosaico de la Biblioteca con la cámara cenital; en el panel del efecto puedes seguir eligiendo cualquier cámara.",
-      "ru": "• Эффект «Прилив пламени» теперь показывается в плитке Библиотеки с камеры сверху — в панели эффекта по-прежнему можно выбрать любую камеру.",
-      "zh": "• “烈焰潮”特效在资源库图块中现在以俯视镜头预览——在特效面板中仍可选择任意镜头。",
-      "ja": "• 「炎の潮」エフェクトのライブラリタイルのプレビューが上からのカメラになりました。エフェクトパネルでは引き続き任意のカメラを選べます。",
-      "ko": "• '화염 해일' 효과가 이제 라이브러리 타일에서 위쪽 카메라로 미리 보입니다. 효과 패널에서는 여전히 원하는 카메라를 선택할 수 있습니다.",
-      "pt-BR": "• O efeito Maré de Chamas agora é exibido no bloco da Biblioteca pela câmera de cima — no painel do efeito você ainda pode escolher qualquer câmera.",
-      "it": "• L'effetto Marea di Fiamme ora viene mostrato nel riquadro della Libreria dalla telecamera dall'alto — nel pannello dell'effetto puoi comunque scegliere qualsiasi telecamera.",
-      "uk": "• Ефект «Приплив полум'я» тепер показується в плитці Бібліотеки з камери згори — у панелі ефекту, як і раніше, можна вибрати будь-яку камеру.",
-      "tr": "• Alev Dalgası efekti artık Kütüphane kutucuğunda üstten kamerayla önizleniyor — efekt panelinde istediğin kamerayı seçmeye devam edebilirsin.",
-      "zh-TW": "• 「烈焰潮」特效在資源庫圖塊中現在以俯視鏡頭預覽——在特效面板中仍可選擇任意鏡頭。"
+      "pl": "• Powiększono scenę wszystkich 19 ognistych efektów maga, tak aby cała animacja i całe światło mieściły się w klatce — w żadnej kamerze nic nie jest już ucinane prostokątną krawędzią, również w eksporcie.",
+      "en": "• Enlarged the scene of all 19 fire mage effects so the whole animation and all of its light fit inside the frame — nothing is cut off by a rectangular edge in any camera anymore, including in exports.",
+      "de": "• Die Szene aller 19 Feuermagier-Effekte wurde vergrößert, damit die gesamte Animation und das ganze Licht in den Rahmen passen — in keiner Kamera wird mehr etwas an einer rechteckigen Kante abgeschnitten, auch nicht im Export.",
+      "fr": "• La scène des 19 effets de mage de feu a été agrandie pour que toute l’animation et toute la lumière tiennent dans le cadre — plus rien n’est coupé par un bord rectangulaire, quelle que soit la caméra, y compris à l’export.",
+      "es": "• Se amplió la escena de los 19 efectos de mago de fuego para que toda la animación y toda la luz quepan en el encuadre: ya no se corta nada con un borde rectangular en ninguna cámara, tampoco al exportar.",
+      "ru": "• Сцена всех 19 эффектов огненного мага увеличена, чтобы вся анимация и весь свет помещались в кадр — ни в одной камере ничего больше не обрезается прямоугольным краем, в том числе при экспорте.",
+      "zh": "• 放大了全部 19 个火焰法师特效的场景，使完整动画和全部光照都能容纳在画面内——任何镜头下都不再被矩形边缘裁切，导出时也是如此。",
+      "ja": "• 炎の魔法使いエフェクト全 19 種のシーンを拡大し、アニメーションと光全体がフレームに収まるようにしました。どのカメラでも四角い端で切れることはなくなり、書き出しも同様です。",
+      "ko": "• 화염 마법사 효과 19종 전체의 장면을 키워 애니메이션과 빛 전체가 프레임 안에 들어가도록 했습니다. 이제 어떤 카메라에서도 사각형 가장자리에서 잘리지 않으며, 내보내기에서도 마찬가지입니다.",
+      "pt-BR": "• A cena dos 19 efeitos de mago de fogo foi ampliada para que toda a animação e toda a luz caibam no quadro — nada mais é cortado por uma borda retangular em nenhuma câmera, inclusive na exportação.",
+      "it": "• La scena di tutti i 19 effetti del mago del fuoco è stata ingrandita perché l’intera animazione e tutta la luce rientrino nel riquadro — in nessuna telecamera viene più tagliato nulla da un bordo rettangolare, anche nell’esportazione.",
+      "uk": "• Сцену всіх 19 ефектів вогняного мага збільшено, щоб уся анімація й усе світло вміщалися в кадр — у жодній камері більше нічого не обрізається прямокутним краєм, зокрема й під час експорту.",
+      "tr": "• 19 ateş büyücüsü efektinin tamamının sahnesi büyütüldü; böylece animasyonun ve ışığın tamamı kareye sığıyor — artık hiçbir kamerada, dışa aktarmada da dahil, hiçbir şey dikdörtgen bir kenarla kesilmiyor.",
+      "zh-TW": "• 放大了全部 19 個火焰法師特效的場景，讓完整動畫和全部光照都能容納在畫面內——任何鏡頭下都不再被矩形邊緣裁切，匯出時也是如此。"
     }
   }
 }

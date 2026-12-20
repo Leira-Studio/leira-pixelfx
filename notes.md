@@ -1,5 +1,5 @@
-# Leira PixelFX beta 1.7.75
+# Leira PixelFX beta 1.7.76
 
-- Efekt Przypływ płomieni jest teraz pokazywany w kafelku Biblioteki z kamery z góry — w panelu efektu nadal możesz wybrać dowolną kamerę.
+- Powiększono scenę wszystkich 19 ognistych efektów maga, tak aby cała animacja i całe światło mieściły się w klatce — w żadnej kamerze nic nie jest już ucinane prostokątną krawędzią, również w eksporcie.
 
-- The Flame Tide effect is now previewed in its Library tile from the top camera — you can still pick any camera in the effect panel.
+- Enlarged the scene of all 19 fire mage effects so the whole animation and all of its light fit inside the frame — nothing is cut off by a rectangular edge in any camera anymore, including in exports.
