@@ -29,26 +29,26 @@
     }
   },
   "web": {
-    "version": "1.7.73",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.73/leira-web-1.7.73.html",
-    "sha256": "021ecc9bcdca98b308d2f8515cee3c7d7cef571dcfcc65ec5ab6a1b9db739169",
-    "size": 17442610,
+    "version": "1.7.74",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.74/leira-web-1.7.74.html",
+    "sha256": "472779b0c0e37a89081a62e7c47271700a6fcee67f12dcdd347ee16d75cb33bb",
+    "size": 17446882,
     "minShell": "1.4.0",
     "notes": {
-      "pl": "• Nowe efekty Leira: 19 ognistych ataków maga (pocisk, ściana, filary, deszcz ognia, słońce, gejzer magmy, czakramy, smok i inne) — każdy z przełącznikiem kamery Bok / Z góry / Skos i 3 wariantami koloru w jednym kafelku. Efekty bez postaci i manekina, w NOWE oraz w folderach ataki magiczne i ataki dystansowe; kolor efektu zmienia tylko sam efekt.",
-      "en": "• New Leira effects: 19 fire mage attacks (bolt, wall, pillars, fire rain, sun, magma geyser, chakrams, dragon and more) — each with a Side / Top / Diagonal camera switch and 3 colour variants in a single tile. Effects without a character or dummy, in NEW and in the magic attacks and ranged attacks folders; effect colour changes only the effect itself.",
-      "de": "• Neue Leira-Effekte: 19 Feuermagier-Angriffe (Geschoss, Wand, Säulen, Feuerregen, Sonne, Magmageysir, Chakrams, Drache und mehr) – jeweils mit Kamerawahl Seite / Oben / Schräg und 3 Farbvarianten in einer Kachel. Effekte ohne Figur und Puppe, in NEU sowie in den Ordnern Magieangriffe und Fernkampf; die Effektfarbe ändert nur den Effekt selbst.",
-      "fr": "• Nouveaux effets Leira : 19 attaques de mage de feu (trait, mur, piliers, pluie de feu, soleil, geyser de magma, chakrams, dragon et plus) — chacune avec caméra côté / dessus / diagonale et 3 variantes de couleur dans une seule tuile. Effets sans personnage ni mannequin, dans NOUVEAU et dans les dossiers attaques magiques et attaques à distance ; la couleur de l’effet ne modifie que l’effet lui-même.",
-      "es": "• Nuevos efectos Leira: 19 ataques de mago de fuego (proyectil, muro, pilares, lluvia de fuego, sol, géiser de magma, chakrams, dragón y más), cada uno con cámara lado / arriba / diagonal y 3 variantes de color en una sola casilla. Efectos sin personaje ni muñeco, en NUEVO y en las carpetas ataques mágicos y ataques a distancia; el color del efecto cambia solo el propio efecto.",
-      "ru": "• Новые эффекты Leira: 19 огненных атак мага (снаряд, стена, столпы, огненный дождь, солнце, гейзер магмы, чакрамы, дракон и другие) — каждая с камерой сбоку / сверху / по диагонали и 3 цветовыми вариантами в одной плитке. Эффекты без персонажа и манекена, в НОВОЕ и в папках «магические атаки» и «дальний бой»; цвет эффекта меняет только сам эффект.",
-      "zh": "• Leira 新特效：19 个火焰法师攻击（火焰弹、火墙、火柱、火雨、太阳、岩浆喷泉、轮刃、火龙等），每个都可切换侧面 / 俯视 / 斜视镜头，并在同一图块中提供 3 种颜色变体。特效不含角色和木桩，位于“新”以及“魔法攻击”和“远程攻击”文件夹；特效颜色只改变特效本身。",
-      "ja": "• Leira の新エフェクト：炎の魔法使いの攻撃 19 種（ボルト、壁、火柱、火の雨、太陽、マグマ間欠泉、チャクラム、竜など）。それぞれ横 / 上 / 斜めのカメラ切替と 3 つのカラーバリエーションを 1 つのタイルに収録。キャラクターと木人なしのエフェクトで、NEW と「魔法攻撃」「遠距離攻撃」フォルダーに追加。エフェクトカラーはエフェクトだけを変更します。",
-      "ko": "• Leira 새 효과: 화염 마법사 공격 19종(화염탄, 화염 벽, 화염 기둥, 불의 비, 태양, 마그마 간헐천, 차크람, 용 등) — 각각 측면 / 위 / 대각선 카메라 전환과 3가지 색상 변형을 하나의 타일에 담았습니다. 캐릭터와 허수아비 없는 효과로 NEW와 마법 공격, 원거리 공격 폴더에 있으며, 효과 색상은 효과 자체만 바꿉니다.",
-      "pt-BR": "• Novos efeitos Leira: 19 ataques de mago de fogo (projétil, muralha, pilares, chuva de fogo, sol, gêiser de magma, chakrams, dragão e mais) — cada um com câmera lado / cima / diagonal e 3 variantes de cor em um único bloco. Efeitos sem personagem nem boneco, em NOVO e nas pastas ataques mágicos e ataques à distância; a cor do efeito muda apenas o próprio efeito.",
-      "it": "• Nuovi effetti Leira: 19 attacchi del mago del fuoco (dardo, muro, pilastri, pioggia di fuoco, sole, geyser di magma, chakram, drago e altri), ciascuno con telecamera laterale / dall’alto / diagonale e 3 varianti di colore in un’unica tessera. Effetti senza personaggio né manichino, in NUOVI e nelle cartelle attacchi magici e attacchi a distanza; il colore dell’effetto cambia solo l’effetto stesso.",
-      "uk": "• Нові ефекти Leira: 19 вогняних атак мага (снаряд, стіна, стовпи, вогняний дощ, сонце, гейзер магми, чакрами, дракон та інші) — кожна з камерою збоку / згори / по діагоналі та 3 колірними варіантами в одній плитці. Ефекти без персонажа й манекена, у НОВЕ та в теках «магічні атаки» і «дальній бій»; колір ефекту змінює лише сам ефект.",
-      "tr": "• Yeni Leira efektleri: 19 ateş büyücüsü saldırısı (mermi, duvar, sütunlar, ateş yağmuru, güneş, magma gayzeri, çakramlar, ejderha ve daha fazlası) — her biri tek bir karede Yan / Üst / Çapraz kamera seçimi ve 3 renk varyantıyla. Karakter ve kukla içermeyen efektler YENİ ile büyü saldırıları ve menzilli saldırılar klasörlerinde; efekt rengi yalnızca efektin kendisini değiştirir.",
-      "zh-TW": "• Leira 新特效：19 個火焰法師攻擊（火焰彈、火牆、火柱、火雨、太陽、岩漿噴泉、輪刃、火龍等），每個都可切換側面 / 俯視 / 斜視鏡頭，並在同一圖塊中提供 3 種顏色變體。特效不含角色和木樁，位於「新」以及「魔法攻擊」和「遠程攻擊」資料夾；特效顏色只改變特效本身。"
+      "pl": "• Naprawiono zatrzymywanie się animacji w kafelkach Biblioteki podczas przewijania — widoczne, załadowane podglądy grają teraz płynnie bez przerwy, a w trakcie przewijania wstrzymywane jest tylko wczytywanie nowych kafelków.",
+      "en": "• Fixed Library tile animations pausing while scrolling — visible, loaded previews now keep playing smoothly, and only loading of new tiles waits while you scroll.",
+      "de": "• Behoben: Animationen in den Bibliothekskacheln hielten beim Scrollen an — sichtbare, geladene Vorschauen laufen jetzt flüssig weiter, nur das Laden neuer Kacheln wartet während des Scrollens.",
+      "fr": "• Correction : les animations des tuiles de la Bibliothèque se mettaient en pause pendant le défilement — les aperçus visibles et chargés continuent désormais de jouer sans interruption ; seul le chargement de nouvelles tuiles attend la fin du défilement.",
+      "es": "• Corregido: las animaciones de los mosaicos de la Biblioteca se pausaban al desplazarse — las vistas previas visibles y cargadas ahora siguen reproduciéndose con fluidez; solo la carga de nuevos mosaicos espera mientras te desplazas.",
+      "ru": "• Исправлена остановка анимаций в плитках Библиотеки при прокрутке — видимые загруженные превью теперь воспроизводятся плавно без пауз, а во время прокрутки откладывается только загрузка новых плиток.",
+      "zh": "• 修复了滚动时资源库图块动画暂停的问题——可见且已加载的预览现在会持续流畅播放，滚动期间只会推迟加载新图块。",
+      "ja": "• スクロール中にライブラリのタイルのアニメーションが止まる問題を修正しました。表示中の読み込み済みプレビューは途切れずに再生され、スクロール中は新しいタイルの読み込みだけが待機します。",
+      "ko": "• 스크롤할 때 라이브러리 타일 애니메이션이 멈추던 문제를 수정했습니다. 화면에 보이는 로드된 미리보기는 이제 끊김 없이 재생되며, 스크롤 중에는 새 타일 로딩만 대기합니다.",
+      "pt-BR": "• Corrigido: as animações dos blocos da Biblioteca pausavam durante a rolagem — as prévias visíveis e carregadas agora continuam tocando sem parar; só o carregamento de novos blocos espera enquanto você rola.",
+      "it": "• Corretto: le animazioni dei riquadri della Libreria si fermavano durante lo scorrimento — le anteprime visibili e caricate ora continuano a scorrere fluide; durante lo scorrimento attende solo il caricamento dei nuovi riquadri.",
+      "uk": "• Виправлено зупинку анімацій у плитках Бібліотеки під час прокручування — видимі завантажені прев'ю тепер відтворюються плавно без пауз, а під час прокручування відкладається лише завантаження нових плиток.",
+      "tr": "• Kaydırma sırasında Kütüphane kutucuklarındaki animasyonların durması düzeltildi — görünen ve yüklenmiş önizlemeler artık kesintisiz oynuyor; kaydırma sırasında yalnızca yeni kutucukların yüklenmesi bekletiliyor.",
+      "zh-TW": "• 修正了捲動時資源庫圖塊動畫暫停的問題——可見且已載入的預覽現在會持續流暢播放，捲動期間只會延後載入新圖塊。"
     }
   }
 }
