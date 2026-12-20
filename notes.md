@@ -1,5 +1,5 @@
-# Leira PixelFX beta 1.7.76
+# Leira PixelFX beta 1.7.77
 
-- Powiększono scenę wszystkich 19 ognistych efektów maga, tak aby cała animacja i całe światło mieściły się w klatce — w żadnej kamerze nic nie jest już ucinane prostokątną krawędzią, również w eksporcie.
+- Ciaśniejsze kadrowanie 19 ognistych efektów maga: scena obejmuje teraz tylko widoczną animację i światło z lekkim zapasem, więc efekty są większe w kafelkach Biblioteki i skalują się razem z kafelkiem, a podglądy działają płynniej. Słaba poświata przy krawędzi łagodnie zanika zamiast ucinać się prostokątem.
 
-- Enlarged the scene of all 19 fire mage effects so the whole animation and all of its light fit inside the frame — nothing is cut off by a rectangular edge in any camera anymore, including in exports.
+- Tighter framing for the 19 fire mage effects: the scene now covers only the visible animation and light with a small margin, so the effects are larger in Library tiles, scale with the tile, and previews run more smoothly. Faint glow near the edge now fades out softly instead of being cut by a rectangle.
