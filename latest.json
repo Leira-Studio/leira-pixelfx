@@ -29,26 +29,26 @@
     }
   },
   "web": {
-    "version": "1.7.74",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.74/leira-web-1.7.74.html",
-    "sha256": "472779b0c0e37a89081a62e7c47271700a6fcee67f12dcdd347ee16d75cb33bb",
-    "size": 17446882,
+    "version": "1.7.75",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.75/leira-web-1.7.75.html",
+    "sha256": "abb44f30015f9f921b73271df2b28034a9755847f94e81d53e6eca0c6828a5ea",
+    "size": 17449974,
     "minShell": "1.4.0",
     "notes": {
-      "pl": "• Naprawiono zatrzymywanie się animacji w kafelkach Biblioteki podczas przewijania — widoczne, załadowane podglądy grają teraz płynnie bez przerwy, a w trakcie przewijania wstrzymywane jest tylko wczytywanie nowych kafelków.",
-      "en": "• Fixed Library tile animations pausing while scrolling — visible, loaded previews now keep playing smoothly, and only loading of new tiles waits while you scroll.",
-      "de": "• Behoben: Animationen in den Bibliothekskacheln hielten beim Scrollen an — sichtbare, geladene Vorschauen laufen jetzt flüssig weiter, nur das Laden neuer Kacheln wartet während des Scrollens.",
-      "fr": "• Correction : les animations des tuiles de la Bibliothèque se mettaient en pause pendant le défilement — les aperçus visibles et chargés continuent désormais de jouer sans interruption ; seul le chargement de nouvelles tuiles attend la fin du défilement.",
-      "es": "• Corregido: las animaciones de los mosaicos de la Biblioteca se pausaban al desplazarse — las vistas previas visibles y cargadas ahora siguen reproduciéndose con fluidez; solo la carga de nuevos mosaicos espera mientras te desplazas.",
-      "ru": "• Исправлена остановка анимаций в плитках Библиотеки при прокрутке — видимые загруженные превью теперь воспроизводятся плавно без пауз, а во время прокрутки откладывается только загрузка новых плиток.",
-      "zh": "• 修复了滚动时资源库图块动画暂停的问题——可见且已加载的预览现在会持续流畅播放，滚动期间只会推迟加载新图块。",
-      "ja": "• スクロール中にライブラリのタイルのアニメーションが止まる問題を修正しました。表示中の読み込み済みプレビューは途切れずに再生され、スクロール中は新しいタイルの読み込みだけが待機します。",
-      "ko": "• 스크롤할 때 라이브러리 타일 애니메이션이 멈추던 문제를 수정했습니다. 화면에 보이는 로드된 미리보기는 이제 끊김 없이 재생되며, 스크롤 중에는 새 타일 로딩만 대기합니다.",
-      "pt-BR": "• Corrigido: as animações dos blocos da Biblioteca pausavam durante a rolagem — as prévias visíveis e carregadas agora continuam tocando sem parar; só o carregamento de novos blocos espera enquanto você rola.",
-      "it": "• Corretto: le animazioni dei riquadri della Libreria si fermavano durante lo scorrimento — le anteprime visibili e caricate ora continuano a scorrere fluide; durante lo scorrimento attende solo il caricamento dei nuovi riquadri.",
-      "uk": "• Виправлено зупинку анімацій у плитках Бібліотеки під час прокручування — видимі завантажені прев'ю тепер відтворюються плавно без пауз, а під час прокручування відкладається лише завантаження нових плиток.",
-      "tr": "• Kaydırma sırasında Kütüphane kutucuklarındaki animasyonların durması düzeltildi — görünen ve yüklenmiş önizlemeler artık kesintisiz oynuyor; kaydırma sırasında yalnızca yeni kutucukların yüklenmesi bekletiliyor.",
-      "zh-TW": "• 修正了捲動時資源庫圖塊動畫暫停的問題——可見且已載入的預覽現在會持續流暢播放，捲動期間只會延後載入新圖塊。"
+      "pl": "• Efekt Przypływ płomieni jest teraz pokazywany w kafelku Biblioteki z kamery z góry — w panelu efektu nadal możesz wybrać dowolną kamerę.",
+      "en": "• The Flame Tide effect is now previewed in its Library tile from the top camera — you can still pick any camera in the effect panel.",
+      "de": "• Der Effekt Flammenflut wird in seiner Bibliothekskachel jetzt aus der Draufsicht-Kamera gezeigt — im Effektbereich kannst du weiterhin jede Kamera wählen.",
+      "fr": "• L'effet Marée de flammes est désormais prévisualisé dans sa vignette de la Bibliothèque avec la caméra du dessus — vous pouvez toujours choisir n'importe quelle caméra dans le panneau de l'effet.",
+      "es": "• El efecto Marea de llamas ahora se muestra en su mosaico de la Biblioteca con la cámara cenital; en el panel del efecto puedes seguir eligiendo cualquier cámara.",
+      "ru": "• Эффект «Прилив пламени» теперь показывается в плитке Библиотеки с камеры сверху — в панели эффекта по-прежнему можно выбрать любую камеру.",
+      "zh": "• “烈焰潮”特效在资源库图块中现在以俯视镜头预览——在特效面板中仍可选择任意镜头。",
+      "ja": "• 「炎の潮」エフェクトのライブラリタイルのプレビューが上からのカメラになりました。エフェクトパネルでは引き続き任意のカメラを選べます。",
+      "ko": "• '화염 해일' 효과가 이제 라이브러리 타일에서 위쪽 카메라로 미리 보입니다. 효과 패널에서는 여전히 원하는 카메라를 선택할 수 있습니다.",
+      "pt-BR": "• O efeito Maré de Chamas agora é exibido no bloco da Biblioteca pela câmera de cima — no painel do efeito você ainda pode escolher qualquer câmera.",
+      "it": "• L'effetto Marea di Fiamme ora viene mostrato nel riquadro della Libreria dalla telecamera dall'alto — nel pannello dell'effetto puoi comunque scegliere qualsiasi telecamera.",
+      "uk": "• Ефект «Приплив полум'я» тепер показується в плитці Бібліотеки з камери згори — у панелі ефекту, як і раніше, можна вибрати будь-яку камеру.",
+      "tr": "• Alev Dalgası efekti artık Kütüphane kutucuğunda üstten kamerayla önizleniyor — efekt panelinde istediğin kamerayı seçmeye devam edebilirsin.",
+      "zh-TW": "• 「烈焰潮」特效在資源庫圖塊中現在以俯視鏡頭預覽——在特效面板中仍可選擇任意鏡頭。"
     }
   }
 }

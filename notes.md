@@ -1,5 +1,5 @@
-# Leira PixelFX beta 1.7.74
+# Leira PixelFX beta 1.7.75
 
-- Naprawiono zatrzymywanie się animacji w kafelkach Biblioteki podczas przewijania — widoczne, załadowane podglądy grają teraz płynnie bez przerwy, a w trakcie przewijania wstrzymywane jest tylko wczytywanie nowych kafelków.
+- Efekt Przypływ płomieni jest teraz pokazywany w kafelku Biblioteki z kamery z góry — w panelu efektu nadal możesz wybrać dowolną kamerę.
 
-- Fixed Library tile animations pausing while scrolling — visible, loaded previews now keep playing smoothly, and only loading of new tiles waits while you scroll.
+- The Flame Tide effect is now previewed in its Library tile from the top camera — you can still pick any camera in the effect panel.
