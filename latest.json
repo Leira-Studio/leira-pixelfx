@@ -29,25 +29,25 @@
     }
   },
   "web": {
-    "version": "1.7.80",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.80/leira-web-1.7.80.html",
-    "sha256": "fb2309477cb29b74080f3aea81cfc9d0b073e0938094a53438c99472eff6f6fa",
-    "size": 20958390,
+    "version": "1.7.81",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.81/leira-web-1.7.81.html",
+    "sha256": "d5377bc86aaef4916c07bea7a237135cccf6f4054481a6abf3828c0e919720b6",
+    "size": 20961473,
     "notes": {
-      "pl": "• Poprawki nowych efektów: usunięto oślepiające białe błyski, wyśrodkowano przesunięte kafelki (m.in. Wachlarz kłów) i zastąpiono standardowe postacie oraz manekiny własnymi postaciami i skinem manekina Leira.",
-      "en": "• Fixes for new effects: removed blinding white flashes, centered off-center tiles (including A fan of fangs), and replaced standard characters and mannequins with Leira characters and the Leira mannequin skin.",
-      "de": "• Korrekturen für neue Effekte: blendende weiße Blitze entfernt, verschobene Kacheln zentriert (u. a. Reißzahnfächer) und Standardfiguren sowie Puppen durch Leira-Charaktere und den Leira-Puppen-Skin ersetzt.",
-      "fr": "• Correctifs pour les nouveaux effets : suppression des flashs blancs aveuglants, centrage des tuiles décalées (dont Éventail de crocs) et remplacement des personnages et mannequins standard par ceux de Leira.",
-      "es": "• Correcciones en los nuevos efectos: eliminados los destellos blancos cegadores, centradas las fichas desplazadas (como Abanico de colmillos) y sustituidos los personajes y maniquíes estándar por los de Leira.",
-      "ru": "• Исправления новых эффектов: убраны ослепляющие белые вспышки, отцентрированы смещённые плитки (включая Веер клыков), а стандартные персонажи и манекены заменены на персонажей и скин манекена Leira.",
-      "zh": "• 修复新特效：移除了刺眼的白色闪光、居中对齐偏移的图块（含毒牙扇），并将标准角色与木偶替换为 Leira 专属角色与木偶外观。",
-      "ja": "• 新エフェクトの修正：眩しい白フラッシュを除去し、ズレていたタイル（牙の扇など）を中央揃えにし、標準キャラクターとマネキンを Leira 専用キャラクターとマネキンスキンに置き換えました。",
-      "ko": "• 새 이펙트 수정: 눈부신 흰색 플래시를 제거하고 치우친 타일(송곳니 부채 등)을 중앙 정렬했으며, 기본 캐릭터와 마네킹을 Leira 전용 캐릭터 및 마네킹 스킨으로 교체했습니다.",
-      "pt-BR": "• Correções nos novos efeitos: removidos flashes brancos ofuscantes, centralizados blocos desalinhados (como Leque de presas) e substituídos personagens e manequins padrão pelos da Leira.",
-      "it": "• Correzioni per i nuovi effetti: rimossi i lampi bianchi accecanti, centrate le tessere spostate (tra cui Ventaglio di zanne) e sostituiti personaggi e manichini standard con quelli di Leira.",
-      "uk": "• Виправлення нових ефектів: прибрано сліпучі білі спалахи, відцентровано зміщені плитки (зокрема Віяло іклів), а стандартних персонажів і манекенів замінено на персонажів та скін манекена Leira.",
-      "tr": "• Yeni efekt düzeltmeleri: göz kamaştıran beyaz flaşlar kaldırıldı, kayık karolar ortalandı (Diş yelpazesi dâhil) ve standart karakter ile mankenler Leira karakterleri ve manken görünümüyle değiştirildi.",
-      "zh-TW": "• 修正新特效：移除了刺眼的白色閃光、置中對齊偏移的圖塊（含毒牙扇），並將標準角色與木偶替換為 Leira 專屬角色與木偶外觀。"
+      "pl": "• Naprawiono portale: przywrócono natywne kadry wszystkich 22 portali i efektów buforowych (wyglądają jak w 1.7.79), zachowując usunięcie białych błysków, wyśrodkowanie i postacie oraz manekina Leira.",
+      "en": "• Fixed portals: restored the native frames of all 22 portals and screen-buffer effects (they look as in 1.7.79), keeping the white-flash removal, centering, and Leira characters and mannequin.",
+      "de": "• Portale repariert: native Rahmen aller 22 Portale und Puffer-Effekte wiederhergestellt (wie in 1.7.79); Blitzentfernung, Zentrierung und Leira-Figuren bleiben erhalten.",
+      "fr": "• Portails corrigés : cadres natifs restaurés pour les 22 portails et effets à tampon (comme en 1.7.79), en conservant la suppression des flashs, le centrage et les personnages Leira.",
+      "es": "• Portales corregidos: se restauraron los marcos nativos de los 22 portales y efectos de búfer (como en 1.7.79), manteniendo la eliminación de destellos, el centrado y los personajes Leira.",
+      "ru": "• Исправлены порталы: восстановлены исходные кадры всех 22 порталов и буферных эффектов (как в 1.7.79); удаление вспышек, центрирование и персонажи Leira сохранены.",
+      "zh": "• 修复传送门：恢复全部 22 个传送门及缓冲特效的原生画框（与 1.7.79 一致），同时保留白闪移除、居中与 Leira 角色及木偶。",
+      "ja": "• ポータルを修正：22種のポータルとバッファ系エフェクトの元のフレームを復元（1.7.79と同じ）。白フラッシュ除去・中央揃え・Leiraキャラは維持。",
+      "ko": "• 포털 수정: 22개 포털과 버퍼 이펙트의 원래 프레임을 복원(1.7.79와 동일)했으며, 흰 플래시 제거·중앙 정렬·Leira 캐릭터는 유지됩니다.",
+      "pt-BR": "• Portais corrigidos: restaurados os quadros nativos dos 22 portais e efeitos de buffer (como na 1.7.79), mantendo a remoção de flashes, a centralização e os personagens Leira.",
+      "it": "• Portali corretti: ripristinati i riquadri nativi dei 22 portali ed effetti a buffer (come in 1.7.79), mantenendo rimozione dei lampi, centratura e personaggi Leira.",
+      "uk": "• Виправлено портали: відновлено рідні кадри всіх 22 порталів і буферних ефектів (як у 1.7.79); прибрані спалахи, центрування й персонажі Leira збережені.",
+      "tr": "• Portallar düzeltildi: 22 portalın ve tampon efektlerinin özgün kareleri geri getirildi (1.7.79'daki gibi); flaş kaldırma, ortalama ve Leira karakterleri korundu.",
+      "zh-TW": "• 修正傳送門：恢復全部 22 個傳送門及緩衝特效的原生畫框（與 1.7.79 一致），同時保留白閃移除、置中與 Leira 角色及木偶。"
     }
   }
 }

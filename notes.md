@@ -1,5 +1,5 @@
-# Leira PixelFX beta 1.7.80
+# Leira PixelFX beta 1.7.81
 
-- Poprawki nowych efektów: usunięto oślepiające białe błyski, wyśrodkowano przesunięte kafelki (m.in. Wachlarz kłów) i zastąpiono standardowe postacie oraz manekiny własnymi postaciami i skinem manekina Leira.
+- Naprawiono portale: przywrócono natywne kadry wszystkich 22 portali i efektów buforowych (wyglądają jak w 1.7.79), zachowując usunięcie białych błysków, wyśrodkowanie i postacie oraz manekina Leira.
 
-- Fixes for new effects: removed blinding white flashes, centered off-center tiles (including A fan of fangs), and replaced standard characters and mannequins with Leira characters and the Leira mannequin skin.
+- Fixed portals: restored the native frames of all 22 portals and screen-buffer effects (they look as in 1.7.79), keeping the white-flash removal, centering, and Leira characters and mannequin.
