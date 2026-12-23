@@ -29,26 +29,25 @@
     }
   },
   "web": {
-    "version": "1.7.78",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.78/leira-web-1.7.78.html",
-    "sha256": "d18969bf3a4e6ac38a1fdca74a993edad81d758795370e17b4821db5f47ff853",
-    "size": 17462555,
-    "minShell": "1.4.0",
+    "version": "1.7.79",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.79/leira-web-1.7.79.html",
+    "sha256": "c5ebb224865eccbd0e0f96d766fd68ca94d95b26c064129efd3159481acd82a0",
+    "size": 20954911,
     "notes": {
-      "pl": "• Usunięto pełnoekranowy biały błysk z efektu Miniaturowe słońce — reszta animacji pozostaje bez zmian.",
-      "en": "• Removed the full-frame white flash from the Miniature Sun effect — the rest of the animation is unchanged.",
-      "de": "• Den bildfüllenden weißen Blitz aus dem Effekt Miniatursonne entfernt — der Rest der Animation bleibt unverändert.",
-      "fr": "• Suppression du flash blanc plein cadre de l’effet Soleil miniature — le reste de l’animation est inchangé.",
-      "es": "• Se eliminó el destello blanco de pantalla completa del efecto Sol en miniatura; el resto de la animación no cambia.",
-      "ru": "• Убрана белая вспышка на весь кадр в эффекте «Миниатюрное солнце» — остальная анимация не изменилась.",
-      "zh": "• 移除了“微型太阳”特效中的全画面白色闪光——其余动画保持不变。",
-      "ja": "• 「ミニチュアの太陽」エフェクトの画面全体の白いフラッシュを削除しました。その他のアニメーションは変わりません。",
-      "ko": "• '미니어처 태양' 효과의 전체 화면 흰색 섬광을 제거했습니다. 나머지 애니메이션은 그대로입니다.",
-      "pt-BR": "• Removido o flash branco de quadro inteiro do efeito Sol em Miniatura — o restante da animação não mudou.",
-      "it": "• Rimosso il lampo bianco a pieno riquadro dall’effetto Sole in miniatura — il resto dell’animazione è invariato.",
-      "uk": "• Прибрано білий спалах на весь кадр в ефекті «Мініатюрне сонце» — решта анімації без змін.",
-      "tr": "• Minyatür Güneş efektindeki tam kare beyaz parlama kaldırıldı — animasyonun geri kalanı değişmedi.",
-      "zh-TW": "• 移除了「微型太陽」特效中的全畫面白色閃光——其餘動畫保持不變。"
+      "pl": "• Dodano 171 nowych efektów NeoFX 2 (wszystkie oznaczone jako NOWOŚĆ): 128 efektów i umiejętności z pakietów NeoFX 2 v12 (w tym 6 animacji Mszystego golema), 22 portale z wariantami faz oraz 21 ognistych zaklęć Władcy Płomieni w 3 kamerach (Bok, Z góry, Skos) z ciasnym kadrowaniem i bez pełnoekranowych błysków.",
+      "en": "• Added 171 new NeoFX 2 effects (all marked as NEW): 128 effects and skills from the NeoFX 2 v12 packs (including 6 Mossy Golem animations), 22 portals with phase variants, and 21 Fire Lord spells in 3 cameras (Side, Top, Isometric) with tight framing and no full-frame flashes.",
+      "de": "• 171 neue NeoFX-2-Effekte hinzugefügt (alle als NEU markiert): 128 Effekte und Fähigkeiten aus den NeoFX-2-v12-Paketen (inkl. 6 Moosgolem-Animationen), 22 Portale mit Phasenvarianten und 21 Feuerlord-Zauber in 3 Kameras (Seite, Oben, Isometrisch) mit engem Zuschnitt und ohne bildfüllende Blitze.",
+      "fr": "• Ajout de 171 nouveaux effets NeoFX 2 (tous marqués NOUVEAU) : 128 effets et compétences des packs NeoFX 2 v12 (dont 6 animations du Golem moussu), 22 portails avec variantes de phase et 21 sorts du Seigneur des Flammes en 3 caméras (Côté, Dessus, Isométrique) avec cadrage serré et sans flash plein cadre.",
+      "es": "• Se añadieron 171 nuevos efectos NeoFX 2 (todos marcados como NUEVO): 128 efectos y habilidades de los paquetes NeoFX 2 v12 (incluidas 6 animaciones del Gólem musgoso), 22 portales con variantes de fase y 21 hechizos del Señor de las Llamas en 3 cámaras (Lateral, Superior, Isométrica) con encuadre ajustado y sin destellos de pantalla completa.",
+      "ru": "• Добавлен 171 новый эффект NeoFX 2 (все отмечены как НОВИНКА): 128 эффектов и навыков из наборов NeoFX 2 v12 (включая 6 анимаций Мшистого голема), 22 портала с вариантами фаз и 21 заклинание Повелителя Пламени в 3 камерах (Сбоку, Сверху, Изометрия) с плотным кадрированием и без вспышек на весь кадр.",
+      "zh": "• 新增 171 个 NeoFX 2 特效（全部标记为 NEW）：来自 NeoFX 2 v12 扩展包的 128 个特效与技能（含 6 个苔藓傀儡动画）、22 个带阶段变体的传送门，以及 21 个三视角（侧面、俯视、等距）火焰领主法术，均采用紧凑取景且无全屏闪光。",
+      "ja": "• 171種類の新しいNeoFX 2エフェクトを追加（すべてNEW表示）：NeoFX 2 v12パックの128エフェクト＆スキル（苔ゴーレム6アニメ含む）、フェーズ切替付きポータル22種、3カメラ（横・上・斜め）対応の炎の支配者スペル21種。タイトなフレーミングで全画面フラッシュなし。",
+      "ko": "• 새로운 NeoFX 2 이펙트 171종 추가(모두 NEW 표시): NeoFX 2 v12 팩의 이펙트·스킬 128종(이끼 골렘 애니메이션 6종 포함), 단계 변형이 있는 포털 22종, 3개 카메라(측면·탑·아이소메트릭) 지원 화염 군주 주문 21종(타이트한 프레이밍, 전체 화면 섬광 제거).",
+      "pt-BR": "• Adicionados 171 novos efeitos NeoFX 2 (todos marcados como NOVO): 128 efeitos e habilidades dos pacotes NeoFX 2 v12 (incluindo 6 animações do Golem Musgoso), 22 portais com variantes de fase e 21 feitiços do Senhor das Chamas em 3 câmeras (Lateral, Topo, Isométrica) com enquadramento justo e sem flashes de tela inteira.",
+      "it": "• Aggiunti 171 nuovi effetti NeoFX 2 (tutti contrassegnati come NUOVO): 128 effetti e abilità dai pacchetti NeoFX 2 v12 (incluse 6 animazioni del Golem muschioso), 22 portali con varianti di fase e 21 incantesimi del Signore delle Fiamme in 3 telecamere (Lato, Alto, Isometrica) con inquadratura stretta e senza lampi a schermo intero.",
+      "uk": "• Додано 171 новий ефект NeoFX 2 (усі позначені як НОВЕ): 128 ефектів і навичок із пакетів NeoFX 2 v12 (включно з 6 анімаціями Мохового голема), 22 портали з варіантами фаз і 21 закляття Володаря Полум'я у 3 камерах (Збоку, Згори, Ізометрія) із щільним кадруванням і без спалахів на весь кадр.",
+      "tr": "• 171 yeni NeoFX 2 efekti eklendi (tümü YENİ olarak işaretlendi): NeoFX 2 v12 paketlerinden 128 efekt ve yetenek (6 Yosun Golemi animasyonu dahil), aşama varyantlı 22 portal ve 3 kameralı (Yan, Üst, İzometrik) 21 Alev Lordu büyüsü; sıkı kadrajlı ve tam ekran flaşsız.",
+      "zh-TW": "• 新增 171 個 NeoFX 2 特效（全部標記為 NEW）：來自 NeoFX 2 v12 擴充包的 128 個特效與技能（含 6 個苔蘚傀儡動畫）、22 個帶階段變體的傳送門，以及 21 個三視角（側面、俯視、等距）火焰領主法術，均採用緊湊取景且無全畫面閃光。"
     }
   }
 }
