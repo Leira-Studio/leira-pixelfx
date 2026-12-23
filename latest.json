@@ -29,25 +29,25 @@
     }
   },
   "web": {
-    "version": "1.7.79",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.79/leira-web-1.7.79.html",
-    "sha256": "c5ebb224865eccbd0e0f96d766fd68ca94d95b26c064129efd3159481acd82a0",
-    "size": 20954911,
+    "version": "1.7.80",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.80/leira-web-1.7.80.html",
+    "sha256": "fb2309477cb29b74080f3aea81cfc9d0b073e0938094a53438c99472eff6f6fa",
+    "size": 20958390,
     "notes": {
-      "pl": "• Dodano 171 nowych efektów NeoFX 2 (wszystkie oznaczone jako NOWOŚĆ): 128 efektów i umiejętności z pakietów NeoFX 2 v12 (w tym 6 animacji Mszystego golema), 22 portale z wariantami faz oraz 21 ognistych zaklęć Władcy Płomieni w 3 kamerach (Bok, Z góry, Skos) z ciasnym kadrowaniem i bez pełnoekranowych błysków.",
-      "en": "• Added 171 new NeoFX 2 effects (all marked as NEW): 128 effects and skills from the NeoFX 2 v12 packs (including 6 Mossy Golem animations), 22 portals with phase variants, and 21 Fire Lord spells in 3 cameras (Side, Top, Isometric) with tight framing and no full-frame flashes.",
-      "de": "• 171 neue NeoFX-2-Effekte hinzugefügt (alle als NEU markiert): 128 Effekte und Fähigkeiten aus den NeoFX-2-v12-Paketen (inkl. 6 Moosgolem-Animationen), 22 Portale mit Phasenvarianten und 21 Feuerlord-Zauber in 3 Kameras (Seite, Oben, Isometrisch) mit engem Zuschnitt und ohne bildfüllende Blitze.",
-      "fr": "• Ajout de 171 nouveaux effets NeoFX 2 (tous marqués NOUVEAU) : 128 effets et compétences des packs NeoFX 2 v12 (dont 6 animations du Golem moussu), 22 portails avec variantes de phase et 21 sorts du Seigneur des Flammes en 3 caméras (Côté, Dessus, Isométrique) avec cadrage serré et sans flash plein cadre.",
-      "es": "• Se añadieron 171 nuevos efectos NeoFX 2 (todos marcados como NUEVO): 128 efectos y habilidades de los paquetes NeoFX 2 v12 (incluidas 6 animaciones del Gólem musgoso), 22 portales con variantes de fase y 21 hechizos del Señor de las Llamas en 3 cámaras (Lateral, Superior, Isométrica) con encuadre ajustado y sin destellos de pantalla completa.",
-      "ru": "• Добавлен 171 новый эффект NeoFX 2 (все отмечены как НОВИНКА): 128 эффектов и навыков из наборов NeoFX 2 v12 (включая 6 анимаций Мшистого голема), 22 портала с вариантами фаз и 21 заклинание Повелителя Пламени в 3 камерах (Сбоку, Сверху, Изометрия) с плотным кадрированием и без вспышек на весь кадр.",
-      "zh": "• 新增 171 个 NeoFX 2 特效（全部标记为 NEW）：来自 NeoFX 2 v12 扩展包的 128 个特效与技能（含 6 个苔藓傀儡动画）、22 个带阶段变体的传送门，以及 21 个三视角（侧面、俯视、等距）火焰领主法术，均采用紧凑取景且无全屏闪光。",
-      "ja": "• 171種類の新しいNeoFX 2エフェクトを追加（すべてNEW表示）：NeoFX 2 v12パックの128エフェクト＆スキル（苔ゴーレム6アニメ含む）、フェーズ切替付きポータル22種、3カメラ（横・上・斜め）対応の炎の支配者スペル21種。タイトなフレーミングで全画面フラッシュなし。",
-      "ko": "• 새로운 NeoFX 2 이펙트 171종 추가(모두 NEW 표시): NeoFX 2 v12 팩의 이펙트·스킬 128종(이끼 골렘 애니메이션 6종 포함), 단계 변형이 있는 포털 22종, 3개 카메라(측면·탑·아이소메트릭) 지원 화염 군주 주문 21종(타이트한 프레이밍, 전체 화면 섬광 제거).",
-      "pt-BR": "• Adicionados 171 novos efeitos NeoFX 2 (todos marcados como NOVO): 128 efeitos e habilidades dos pacotes NeoFX 2 v12 (incluindo 6 animações do Golem Musgoso), 22 portais com variantes de fase e 21 feitiços do Senhor das Chamas em 3 câmeras (Lateral, Topo, Isométrica) com enquadramento justo e sem flashes de tela inteira.",
-      "it": "• Aggiunti 171 nuovi effetti NeoFX 2 (tutti contrassegnati come NUOVO): 128 effetti e abilità dai pacchetti NeoFX 2 v12 (incluse 6 animazioni del Golem muschioso), 22 portali con varianti di fase e 21 incantesimi del Signore delle Fiamme in 3 telecamere (Lato, Alto, Isometrica) con inquadratura stretta e senza lampi a schermo intero.",
-      "uk": "• Додано 171 новий ефект NeoFX 2 (усі позначені як НОВЕ): 128 ефектів і навичок із пакетів NeoFX 2 v12 (включно з 6 анімаціями Мохового голема), 22 портали з варіантами фаз і 21 закляття Володаря Полум'я у 3 камерах (Збоку, Згори, Ізометрія) із щільним кадруванням і без спалахів на весь кадр.",
-      "tr": "• 171 yeni NeoFX 2 efekti eklendi (tümü YENİ olarak işaretlendi): NeoFX 2 v12 paketlerinden 128 efekt ve yetenek (6 Yosun Golemi animasyonu dahil), aşama varyantlı 22 portal ve 3 kameralı (Yan, Üst, İzometrik) 21 Alev Lordu büyüsü; sıkı kadrajlı ve tam ekran flaşsız.",
-      "zh-TW": "• 新增 171 個 NeoFX 2 特效（全部標記為 NEW）：來自 NeoFX 2 v12 擴充包的 128 個特效與技能（含 6 個苔蘚傀儡動畫）、22 個帶階段變體的傳送門，以及 21 個三視角（側面、俯視、等距）火焰領主法術，均採用緊湊取景且無全畫面閃光。"
+      "pl": "• Poprawki nowych efektów: usunięto oślepiające białe błyski, wyśrodkowano przesunięte kafelki (m.in. Wachlarz kłów) i zastąpiono standardowe postacie oraz manekiny własnymi postaciami i skinem manekina Leira.",
+      "en": "• Fixes for new effects: removed blinding white flashes, centered off-center tiles (including A fan of fangs), and replaced standard characters and mannequins with Leira characters and the Leira mannequin skin.",
+      "de": "• Korrekturen für neue Effekte: blendende weiße Blitze entfernt, verschobene Kacheln zentriert (u. a. Reißzahnfächer) und Standardfiguren sowie Puppen durch Leira-Charaktere und den Leira-Puppen-Skin ersetzt.",
+      "fr": "• Correctifs pour les nouveaux effets : suppression des flashs blancs aveuglants, centrage des tuiles décalées (dont Éventail de crocs) et remplacement des personnages et mannequins standard par ceux de Leira.",
+      "es": "• Correcciones en los nuevos efectos: eliminados los destellos blancos cegadores, centradas las fichas desplazadas (como Abanico de colmillos) y sustituidos los personajes y maniquíes estándar por los de Leira.",
+      "ru": "• Исправления новых эффектов: убраны ослепляющие белые вспышки, отцентрированы смещённые плитки (включая Веер клыков), а стандартные персонажи и манекены заменены на персонажей и скин манекена Leira.",
+      "zh": "• 修复新特效：移除了刺眼的白色闪光、居中对齐偏移的图块（含毒牙扇），并将标准角色与木偶替换为 Leira 专属角色与木偶外观。",
+      "ja": "• 新エフェクトの修正：眩しい白フラッシュを除去し、ズレていたタイル（牙の扇など）を中央揃えにし、標準キャラクターとマネキンを Leira 専用キャラクターとマネキンスキンに置き換えました。",
+      "ko": "• 새 이펙트 수정: 눈부신 흰색 플래시를 제거하고 치우친 타일(송곳니 부채 등)을 중앙 정렬했으며, 기본 캐릭터와 마네킹을 Leira 전용 캐릭터 및 마네킹 스킨으로 교체했습니다.",
+      "pt-BR": "• Correções nos novos efeitos: removidos flashes brancos ofuscantes, centralizados blocos desalinhados (como Leque de presas) e substituídos personagens e manequins padrão pelos da Leira.",
+      "it": "• Correzioni per i nuovi effetti: rimossi i lampi bianchi accecanti, centrate le tessere spostate (tra cui Ventaglio di zanne) e sostituiti personaggi e manichini standard con quelli di Leira.",
+      "uk": "• Виправлення нових ефектів: прибрано сліпучі білі спалахи, відцентровано зміщені плитки (зокрема Віяло іклів), а стандартних персонажів і манекенів замінено на персонажів та скін манекена Leira.",
+      "tr": "• Yeni efekt düzeltmeleri: göz kamaştıran beyaz flaşlar kaldırıldı, kayık karolar ortalandı (Diş yelpazesi dâhil) ve standart karakter ile mankenler Leira karakterleri ve manken görünümüyle değiştirildi.",
+      "zh-TW": "• 修正新特效：移除了刺眼的白色閃光、置中對齊偏移的圖塊（含毒牙扇），並將標準角色與木偶替換為 Leira 專屬角色與木偶外觀。"
     }
   }
 }
