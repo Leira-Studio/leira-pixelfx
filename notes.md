@@ -1,16 +1,16 @@
-# Leira PixelFX beta 1.7.85
+# Leira PixelFX beta 1.7.86
 
-- **pl**: Przycisk „aktualizacje”: poprawiona, mniejsza pikselowa ikona odświeżania, dopasowana do wysokości tekstu. Gdy jest dostępna aktualizacja, ikona spokojnie obraca się co ćwierć obrotu, a przycisk świeci na zielono.
-- **en**: “Updates” button: a cleaner, smaller pixel refresh icon sized to match the text. When an update is available, the icon turns calmly a quarter turn at a time and the button glows green.
-- **de**: Schaltfläche „Updates“: ein klareres, kleineres Pixel-Aktualisierungssymbol in Texthöhe. Wenn ein Update verfügbar ist, dreht sich das Symbol ruhig in Vierteldrehungen und die Schaltfläche leuchtet grün.
-- **fr**: Bouton « mises à jour » : une icône pixel d’actualisation plus petite et plus nette, à la hauteur du texte. Quand une mise à jour est disponible, l’icône tourne calmement par quarts de tour et le bouton brille en vert.
-- **es**: Botón «actualizaciones»: un icono de píxeles de actualizar más pequeño y limpio, ajustado a la altura del texto. Cuando hay una actualización disponible, el icono gira con calma de cuarto en cuarto de vuelta y el botón brilla en verde.
-- **ru**: Кнопка «обновления»: более аккуратная и меньшая пиксельная иконка обновления по высоте текста. Когда доступно обновление, иконка спокойно поворачивается на четверть оборота, а кнопка светится зелёным.
-- **zh**: “更新”按钮：更小、更清晰的像素刷新图标，与文字高度相称。有可用更新时，图标平静地每次转动四分之一圈，按钮发出绿色光。
-- **ja**: 「アップデート」ボタン：文字の高さに合わせた、より小さく鮮明なピクセルの更新アイコンにしました。アップデートがあるときは、アイコンが4分の1回転ずつ落ち着いて回り、ボタンが緑に光ります。
-- **ko**: ‘업데이트’ 버튼: 글자 높이에 맞춘 더 작고 깔끔한 픽셀 새로 고침 아이콘. 업데이트가 있으면 아이콘이 4분의 1바퀴씩 차분하게 돌고 버튼이 초록색으로 빛납니다.
-- **pt-BR**: Botão “atualizações”: um ícone pixel de atualização menor e mais limpo, do tamanho da altura do texto. Quando há uma atualização disponível, o ícone gira calmamente de quarto em quarto de volta e o botão brilha em verde.
-- **it**: Pulsante «aggiornamenti»: un’icona pixel di aggiornamento più piccola e pulita, alta quanto il testo. Quando è disponibile un aggiornamento, l’icona ruota con calma di un quarto di giro alla volta e il pulsante si illumina di verde.
-- **uk**: Кнопка «оновлення»: охайніша й менша піксельна іконка оновлення заввишки з текст. Коли доступне оновлення, іконка спокійно повертається на чверть оберту, а кнопка світиться зеленим.
-- **tr**: “Güncellemeler” düğmesi: metin yüksekliğine uygun, daha küçük ve daha temiz bir piksel yenileme simgesi. Güncelleme olduğunda simge sakince çeyrek turlarla döner ve düğme yeşil renkte parlar.
-- **zh-TW**: 「更新」按鈕：更小、更清晰的像素重新整理圖示，與文字高度相稱。有可用更新時，圖示平穩地每次轉動四分之一圈，按鈕發出綠色光。
+- **pl**: Przycisk „aktualizacje”: gdy jest dostępna aktualizacja, przycisk zostaje ciemny jak zwykle, pojawia się tylko zielona kropka w rogu, a ikona robi się zielona i obraca się. Napis pozostaje jasny.
+- **en**: “Updates” button: when an update is available, the button stays dark as usual, only a green dot appears in the corner, and the icon turns green and rotates. The label stays light.
+- **de**: Schaltfläche „Updates“: Wenn ein Update verfügbar ist, bleibt die Schaltfläche wie gewohnt dunkel, nur ein grüner Punkt erscheint in der Ecke, und das Symbol wird grün und dreht sich. Die Beschriftung bleibt hell.
+- **fr**: Bouton « mises à jour » : quand une mise à jour est disponible, le bouton reste sombre comme d’habitude, seul un point vert apparaît dans le coin, et l’icône devient verte et tourne. Le texte reste clair.
+- **es**: Botón «actualizaciones»: cuando hay una actualización disponible, el botón sigue oscuro como siempre, solo aparece un punto verde en la esquina, y el icono se vuelve verde y gira. El texto sigue claro.
+- **ru**: Кнопка «обновления»: когда доступно обновление, кнопка остаётся тёмной, как обычно, в углу появляется только зелёная точка, а иконка становится зелёной и вращается. Надпись остаётся светлой.
+- **zh**: “更新”按钮：有可用更新时，按钮保持原来的深色，只在角落出现一个绿点，图标变为绿色并旋转。文字保持浅色。
+- **ja**: 「アップデート」ボタン：アップデートがあるとき、ボタンは通常どおり暗いままで、隅に緑の点が表示されるだけになり、アイコンが緑になって回転します。文字は明るいままです。
+- **ko**: ‘업데이트’ 버튼: 업데이트가 있으면 버튼은 평소처럼 어둡게 유지되고 모서리에 초록색 점만 나타나며, 아이콘이 초록색으로 바뀌어 회전합니다. 글자는 밝은 색 그대로입니다.
+- **pt-BR**: Botão “atualizações”: quando há uma atualização disponível, o botão continua escuro como sempre, apenas um ponto verde aparece no canto, e o ícone fica verde e gira. O texto continua claro.
+- **it**: Pulsante «aggiornamenti»: quando è disponibile un aggiornamento, il pulsante resta scuro come sempre, compare solo un punto verde nell’angolo e l’icona diventa verde e ruota. Il testo resta chiaro.
+- **uk**: Кнопка «оновлення»: коли доступне оновлення, кнопка залишається темною, як завжди, у кутку з’являється лише зелена точка, а іконка стає зеленою й обертається. Напис залишається світлим.
+- **tr**: “Güncellemeler” düğmesi: güncelleme olduğunda düğme her zamanki gibi koyu kalır, yalnızca köşede yeşil bir nokta belirir, simge yeşile döner ve döner. Yazı açık renkte kalır.
+- **zh-TW**: 「更新」按鈕：有可用更新時，按鈕維持原本的深色，只在角落出現一個綠點，圖示變為綠色並旋轉。文字維持淺色。
