@@ -29,25 +29,25 @@
     }
   },
   "web": {
-    "version": "1.7.83",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.83/leira-web-1.7.83.html",
-    "sha256": "a99b40903f71a0e549e2e43661b70c66b02425ed6970d9eb53cd4d4eb8fa0f8c",
-    "size": 20837037,
+    "version": "1.7.84",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.84/leira-web-1.7.84.html",
+    "sha256": "6e31525543464b6c79c2bd567e1143723d0c5b59d798e50e961791e6ecda3215",
+    "size": 20843169,
     "notes": {
-      "pl": "• Szybsza biblioteka: efekty wczytują się z wyprzedzeniem, zanim do nich przewiniesz, a kafelki daleko poza ekranem zwalniają pamięć, więc długie przewijanie nie spowalnia programu.",
-      "en": "• Faster library: effects now load ahead before you scroll to them, and tiles far off screen release their memory, so long scrolling no longer slows the app down.",
-      "de": "• Schnellere Bibliothek: Effekte werden jetzt vorgeladen, bevor du zu ihnen scrollst, und weit entfernte Kacheln geben ihren Speicher frei, sodass langes Scrollen die App nicht mehr ausbremst.",
-      "fr": "• Bibliothèque plus rapide : les effets se chargent à l’avance avant que vous ne les atteigniez, et les vignettes éloignées libèrent leur mémoire, pour qu’un long défilement ne ralentisse plus l’application.",
-      "es": "• Biblioteca más rápida: los efectos se cargan por adelantado antes de que llegues a ellos y las miniaturas lejanas liberan su memoria, así que desplazarse mucho ya no ralentiza la aplicación.",
-      "ru": "• Библиотека работает быстрее: эффекты загружаются заранее, до того как вы до них докрутите, а далёкие плитки освобождают память, поэтому долгая прокрутка больше не замедляет приложение.",
-      "zh": "• 库运行更快：效果会在滚动到之前提前加载，远离屏幕的卡片会释放内存，长时间滚动也不会再拖慢应用。",
-      "ja": "• ライブラリを高速化しました。スクロール先のエフェクトを先読みし、画面から遠く離れたタイルはメモリを解放するため、長くスクロールしてもアプリが重くなりません。",
-      "ko": "• 라이브러리가 더 빨라졌습니다. 스크롤하기 전에 효과를 미리 불러오고 화면에서 멀리 떨어진 타일은 메모리를 해제하므로 오래 스크롤해도 앱이 느려지지 않습니다.",
-      "pt-BR": "• Biblioteca mais rápida: os efeitos carregam com antecedência antes de você rolar até eles, e os blocos distantes liberam a memória, então rolagens longas não deixam mais o app lento.",
-      "it": "• Libreria più veloce: gli effetti si caricano in anticipo prima che tu li raggiunga e i riquadri lontani liberano la memoria, così lo scorrimento prolungato non rallenta più l’app.",
-      "uk": "• Бібліотека працює швидше: ефекти завантажуються заздалегідь, ще до того, як ви до них догорнете, а віддалені плитки звільняють пам’ять, тож довге прокручування більше не сповільнює застосунок.",
-      "tr": "• Daha hızlı kütüphane: efektler siz kaydırmadan önce önceden yüklenir ve ekrandan uzaktaki karolar belleği serbest bırakır, böylece uzun kaydırmalar uygulamayı yavaşlatmaz.",
-      "zh-TW": "• 資料庫執行更快：效果會在捲動到之前預先載入，遠離畫面的卡片會釋放記憶體，長時間捲動也不會再拖慢應用程式。"
+      "pl": "• Przycisk „aktualizacje” na górnym pasku ma większą, wyraźną pikselową ikonę. Gdy jest dostępna aktualizacja, ikona obraca się, a przycisk podświetla się na różowo i dostaje znacznik.",
+      "en": "• The “updates” button in the top bar has a larger, crisp pixel icon. When an update is available, the icon turns and the button lights up in pink with a small marker.",
+      "de": "• Die Schaltfläche „Updates“ in der oberen Leiste hat ein größeres, klares Pixel-Symbol. Wenn ein Update verfügbar ist, dreht sich das Symbol und die Schaltfläche leuchtet rosa mit einer kleinen Markierung.",
+      "fr": "• Le bouton « mises à jour » de la barre du haut a une icône pixel plus grande et plus nette. Quand une mise à jour est disponible, l’icône tourne et le bouton s’illumine en rose avec un petit repère.",
+      "es": "• El botón «actualizaciones» de la barra superior tiene un icono de píxeles más grande y nítido. Cuando hay una actualización disponible, el icono gira y el botón se ilumina en rosa con una pequeña marca.",
+      "ru": "• У кнопки «обновления» на верхней панели теперь более крупная и чёткая пиксельная иконка. Когда доступно обновление, иконка вращается, а кнопка подсвечивается розовым и получает метку.",
+      "zh": "• 顶部栏的“更新”按钮现在使用更大、更清晰的像素图标。有可用更新时，图标会旋转，按钮会以粉色亮起并显示小标记。",
+      "ja": "• 上部バーの「アップデート」ボタンのアイコンを、より大きく鮮明なピクセルアイコンにしました。アップデートがあるときはアイコンが回転し、ボタンがピンク色に光って小さな目印が付きます。",
+      "ko": "• 상단 바의 ‘업데이트’ 버튼 아이콘을 더 크고 선명한 픽셀 아이콘으로 바꿨습니다. 업데이트가 있으면 아이콘이 회전하고 버튼이 분홍색으로 빛나며 작은 표시가 붙습니다.",
+      "pt-BR": "• O botão “atualizações” da barra superior tem um ícone pixel maior e mais nítido. Quando há uma atualização disponível, o ícone gira e o botão se destaca em rosa com um pequeno marcador.",
+      "it": "• Il pulsante «aggiornamenti» nella barra superiore ha un’icona pixel più grande e nitida. Quando è disponibile un aggiornamento, l’icona ruota e il pulsante si illumina di rosa con un piccolo indicatore.",
+      "uk": "• Кнопка «оновлення» на верхній панелі має більшу й чіткішу піксельну іконку. Коли доступне оновлення, іконка обертається, а кнопка підсвічується рожевим і отримує позначку.",
+      "tr": "• Üst çubuktaki “güncellemeler” düğmesinin simgesi artık daha büyük ve net bir piksel simge. Güncelleme olduğunda simge döner, düğme pembe renkte yanar ve küçük bir işaret alır.",
+      "zh-TW": "• 頂部列的「更新」按鈕現在使用更大、更清晰的像素圖示。有可用更新時，圖示會旋轉，按鈕會以粉紅色亮起並顯示小標記。"
     }
   }
 }
