@@ -1,5 +1,5 @@
-# Leira PixelFX beta 1.7.81
+# Leira PixelFX beta 1.7.82
 
-- Naprawiono portale: przywrócono natywne kadry wszystkich 22 portali i efektów buforowych (wyglądają jak w 1.7.79), zachowując usunięcie białych błysków, wyśrodkowanie i postacie oraz manekina Leira.
+- Usunięto zakładkę Scena (edytor scen) razem z jej kodem. Biblioteka, zakładka Postać, wybór tła podglądu i tło kafelków w bibliotece działają bez zmian.
 
-- Fixed portals: restored the native frames of all 22 portals and screen-buffer effects (they look as in 1.7.79), keeping the white-flash removal, centering, and Leira characters and mannequin.
+- Removed the Scene tab (scene editor) together with its code. The library, the Character tab, the preview background choice and the library tile background work as before.
