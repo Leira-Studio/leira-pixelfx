@@ -29,25 +29,25 @@
     }
   },
   "web": {
-    "version": "1.7.82",
-    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.82/leira-web-1.7.82.html",
-    "sha256": "914505844767d99723fe438b94eb09dcac83823c671eba2459d7f4116b58b859",
-    "size": 20820552,
+    "version": "1.7.83",
+    "url": "https://github.com/Leira-Studio/leira-pixelfx/releases/download/beta-1.7.83/leira-web-1.7.83.html",
+    "sha256": "a99b40903f71a0e549e2e43661b70c66b02425ed6970d9eb53cd4d4eb8fa0f8c",
+    "size": 20837037,
     "notes": {
-      "pl": "• Usunięto zakładkę Scena (edytor scen) razem z jej kodem. Biblioteka, zakładka Postać, wybór tła podglądu i tło kafelków w bibliotece działają bez zmian.",
-      "en": "• Removed the Scene tab (scene editor) together with its code. The library, the Character tab, the preview background choice and the library tile background work as before.",
-      "de": "• Der Tab „Szene“ (Szeneneditor) wurde samt Code entfernt. Bibliothek, Tab „Figur“, Hintergrundwahl der Vorschau und Hintergrund der Bibliothekskacheln funktionieren wie bisher.",
-      "fr": "• L’onglet Scène (éditeur de scènes) a été supprimé avec son code. La bibliothèque, l’onglet Personnage, le choix du fond de l’aperçu et le fond des vignettes fonctionnent comme avant.",
-      "es": "• Se eliminó la pestaña Escena (editor de escenas) junto con su código. La biblioteca, la pestaña Personaje, la elección de fondo de la vista previa y el fondo de las miniaturas funcionan como antes.",
-      "ru": "• Вкладка «Сцена» (редактор сцен) удалена вместе с её кодом. Библиотека, вкладка «Персонаж», выбор фона предпросмотра и фон плиток библиотеки работают как прежде.",
-      "zh": "• 已连同代码移除“场景”标签（场景编辑器）。库、角色标签、预览背景选择和库卡片背景均与之前一样正常工作。",
-      "ja": "• 「シーン」タブ（シーンエディター）をコードごと削除しました。ライブラリ、キャラクタータブ、プレビュー背景の選択、ライブラリのタイル背景はこれまでどおり動作します。",
-      "ko": "• ‘씬’ 탭(씬 에디터)을 코드와 함께 제거했습니다. 라이브러리, 캐릭터 탭, 미리보기 배경 선택, 라이브러리 타일 배경은 이전과 같이 작동합니다.",
-      "pt-BR": "• A aba Cena (editor de cenas) foi removida junto com seu código. A biblioteca, a aba Personagem, a escolha de fundo da prévia e o fundo dos blocos da biblioteca funcionam como antes.",
-      "it": "• La scheda Scena (editor di scene) è stata rimossa insieme al suo codice. La libreria, la scheda Personaggio, la scelta dello sfondo dell’anteprima e lo sfondo dei riquadri funzionano come prima.",
-      "uk": "• Вкладку «Сцена» (редактор сцен) видалено разом з її кодом. Бібліотека, вкладка «Персонаж», вибір фону перегляду та фон плиток бібліотеки працюють як раніше.",
-      "tr": "• Sahne sekmesi (sahne düzenleyici) koduyla birlikte kaldırıldı. Kütüphane, Karakter sekmesi, önizleme arka planı seçimi ve kütüphane karo arka planı eskisi gibi çalışır.",
-      "zh-TW": "• 已連同程式碼移除「場景」分頁（場景編輯器）。資料庫、角色分頁、預覽背景選擇與資料庫卡片背景皆與之前一樣正常運作。"
+      "pl": "• Szybsza biblioteka: efekty wczytują się z wyprzedzeniem, zanim do nich przewiniesz, a kafelki daleko poza ekranem zwalniają pamięć, więc długie przewijanie nie spowalnia programu.",
+      "en": "• Faster library: effects now load ahead before you scroll to them, and tiles far off screen release their memory, so long scrolling no longer slows the app down.",
+      "de": "• Schnellere Bibliothek: Effekte werden jetzt vorgeladen, bevor du zu ihnen scrollst, und weit entfernte Kacheln geben ihren Speicher frei, sodass langes Scrollen die App nicht mehr ausbremst.",
+      "fr": "• Bibliothèque plus rapide : les effets se chargent à l’avance avant que vous ne les atteigniez, et les vignettes éloignées libèrent leur mémoire, pour qu’un long défilement ne ralentisse plus l’application.",
+      "es": "• Biblioteca más rápida: los efectos se cargan por adelantado antes de que llegues a ellos y las miniaturas lejanas liberan su memoria, así que desplazarse mucho ya no ralentiza la aplicación.",
+      "ru": "• Библиотека работает быстрее: эффекты загружаются заранее, до того как вы до них докрутите, а далёкие плитки освобождают память, поэтому долгая прокрутка больше не замедляет приложение.",
+      "zh": "• 库运行更快：效果会在滚动到之前提前加载，远离屏幕的卡片会释放内存，长时间滚动也不会再拖慢应用。",
+      "ja": "• ライブラリを高速化しました。スクロール先のエフェクトを先読みし、画面から遠く離れたタイルはメモリを解放するため、長くスクロールしてもアプリが重くなりません。",
+      "ko": "• 라이브러리가 더 빨라졌습니다. 스크롤하기 전에 효과를 미리 불러오고 화면에서 멀리 떨어진 타일은 메모리를 해제하므로 오래 스크롤해도 앱이 느려지지 않습니다.",
+      "pt-BR": "• Biblioteca mais rápida: os efeitos carregam com antecedência antes de você rolar até eles, e os blocos distantes liberam a memória, então rolagens longas não deixam mais o app lento.",
+      "it": "• Libreria più veloce: gli effetti si caricano in anticipo prima che tu li raggiunga e i riquadri lontani liberano la memoria, così lo scorrimento prolungato non rallenta più l’app.",
+      "uk": "• Бібліотека працює швидше: ефекти завантажуються заздалегідь, ще до того, як ви до них догорнете, а віддалені плитки звільняють пам’ять, тож довге прокручування більше не сповільнює застосунок.",
+      "tr": "• Daha hızlı kütüphane: efektler siz kaydırmadan önce önceden yüklenir ve ekrandan uzaktaki karolar belleği serbest bırakır, böylece uzun kaydırmalar uygulamayı yavaşlatmaz.",
+      "zh-TW": "• 資料庫執行更快：效果會在捲動到之前預先載入，遠離畫面的卡片會釋放記憶體，長時間捲動也不會再拖慢應用程式。"
     }
   }
 }
